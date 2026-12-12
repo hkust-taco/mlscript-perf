@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797077492058,
+  "lastUpdate": 1797081083873,
   "repoUrl": "https://github.com/hkust-taco/mlscript",
   "entries": {
     "Time": [
@@ -817,6 +817,125 @@ window.BENCHMARK_DATA = {
             "name": "worksheet / load / JS",
             "value": 1752.65,
             "range": "1748.2 .. 1840.21",
+            "unit": "ms",
+            "extra": "loading the compiler and the session"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "lionel.parreaux@gmail.com",
+            "name": "Lionel Parreaux",
+            "username": "LPTK"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "19f379d29fd8529cccf08e867bcba31d01cc6983",
+          "message": "Reduce noise in the performance measurements (#687)\n\nCo-authored-by: Claude <noreply@anthropic.com>\nCo-authored-by: Codex <codex@openai.com>",
+          "timestamp": "2026-12-12T21:01:40+08:00",
+          "tree_id": "919e7e024d63989b4e7e1ca2d874db70dfd3be7f",
+          "url": "https://github.com/hkust-taco/mlscript/commit/19f379d29fd8529cccf08e867bcba31d01cc6983"
+        },
+        "date": 1797081083699,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "parsing / compile / JVM cold (process)",
+            "value": 5933.25,
+            "range": "5836.36 .. 5960.85",
+            "unit": "ms",
+            "extra": "fresh JVM, including startup"
+          },
+          {
+            "name": "parsing / compile / JVM cold",
+            "value": 5777.5,
+            "range": "5683.72 .. 5802.47",
+            "unit": "ms",
+            "extra": "first compilation in a fresh JVM"
+          },
+          {
+            "name": "parsing / compile / JVM warm",
+            "value": 1563.24,
+            "range": "1500.17 .. 1774.11",
+            "unit": "ms",
+            "extra": "after 3 warm-up compilations"
+          },
+          {
+            "name": "parsing / compile / JS cold",
+            "value": 7276.12,
+            "range": "7152.06 .. 7432.2",
+            "unit": "ms",
+            "extra": "first compilation after loading the compiler"
+          },
+          {
+            "name": "parsing / compile / JS warm",
+            "value": 6079.25,
+            "range": "5990.51 .. 6204.67",
+            "unit": "ms"
+          },
+          {
+            "name": "parsing / run / JS",
+            "value": 164.8,
+            "range": "161.93 .. 174.57",
+            "unit": "ms",
+            "extra": "after 3 warm-up runs"
+          },
+          {
+            "name": "nofib / compile / JVM cold (process)",
+            "value": 5674.93,
+            "range": "5634.89 .. 5753.43",
+            "unit": "ms",
+            "extra": "fresh JVM, including startup"
+          },
+          {
+            "name": "nofib / compile / JVM cold",
+            "value": 5514.41,
+            "range": "5480.38 .. 5586.11",
+            "unit": "ms",
+            "extra": "first compilation in a fresh JVM"
+          },
+          {
+            "name": "nofib / compile / JVM warm",
+            "value": 1423.29,
+            "range": "1346.56 .. 1646.21",
+            "unit": "ms",
+            "extra": "after 3 warm-up compilations"
+          },
+          {
+            "name": "nofib / compile / JS cold",
+            "value": 6577.57,
+            "range": "6541.15 .. 6665.28",
+            "unit": "ms",
+            "extra": "first compilation after loading the compiler"
+          },
+          {
+            "name": "nofib / compile / JS warm",
+            "value": 5519.47,
+            "range": "5399.31 .. 5587.16",
+            "unit": "ms"
+          },
+          {
+            "name": "nofib / run / JS",
+            "value": 377.26,
+            "range": "375.17 .. 381.21",
+            "unit": "ms",
+            "extra": "after 3 warm-up runs"
+          },
+          {
+            "name": "worksheet / load / JVM",
+            "value": 2733.37,
+            "range": "2722.21 .. 2780.37",
+            "unit": "ms"
+          },
+          {
+            "name": "worksheet / load / JS",
+            "value": 1757.41,
+            "range": "1745.5 .. 1757.65",
             "unit": "ms",
             "extra": "loading the compiler and the session"
           }
