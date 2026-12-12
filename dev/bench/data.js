@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797067197707,
+  "lastUpdate": 1797067199556,
   "repoUrl": "https://github.com/hkust-taco/mlscript",
   "entries": {
     "Time": [
@@ -681,6 +681,112 @@ window.BENCHMARK_DATA = {
             "name": "worksheet / JS peak RSS",
             "value": 450.81,
             "range": "446.14 .. 451.0",
+            "unit": "MB"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "lionel.parreaux@gmail.com",
+            "name": "Lionel Parreaux",
+            "username": "LPTK"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "a8041c7ada123e3c94aa8df2a2505993d3d0776a",
+          "message": "Cover source-level try and finally unwinding in MLscript 0.3.x (#678)\n\nExercise source cleanup directly on normal and abrupt exits, including nested exceptions.\n\nCo-authored-by: OpenAI Codex <codex@openai.com>",
+          "timestamp": "2026-12-12T16:57:41+08:00",
+          "tree_id": "639881543dd867b6f0232e6edae4bcd0f3c66e39",
+          "url": "https://github.com/hkust-taco/mlscript/commit/a8041c7ada123e3c94aa8df2a2505993d3d0776a"
+        },
+        "date": 1797067199283,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "parsing / compile / JVM cold peak RSS",
+            "value": 759.17,
+            "range": "757.92 .. 771.64",
+            "unit": "MB"
+          },
+          {
+            "name": "parsing / compile / JVM warm peak RSS",
+            "value": 1484.95,
+            "unit": "MB"
+          },
+          {
+            "name": "parsing / compile / JS peak RSS",
+            "value": 2199.14,
+            "unit": "MB"
+          },
+          {
+            "name": "parsing / run / peak RSS",
+            "value": 257.78,
+            "unit": "MB"
+          },
+          {
+            "name": "nofib / compile / JVM cold peak RSS",
+            "value": 770.98,
+            "range": "733.59 .. 795.84",
+            "unit": "MB"
+          },
+          {
+            "name": "nofib / compile / JVM warm peak RSS",
+            "value": 1583.55,
+            "unit": "MB"
+          },
+          {
+            "name": "nofib / compile / JS peak RSS",
+            "value": 1078.52,
+            "unit": "MB"
+          },
+          {
+            "name": "nofib / run / peak RSS",
+            "value": 218.39,
+            "unit": "MB"
+          },
+          {
+            "name": "worksheet / JVM retained heap",
+            "value": 39.44,
+            "range": "39.41 .. 39.54",
+            "unit": "MB",
+            "extra": "heap after GC, minus the heap before loading"
+          },
+          {
+            "name": "worksheet / JVM peak RSS",
+            "value": 377.22,
+            "range": "372.34 .. 382.86",
+            "unit": "MB"
+          },
+          {
+            "name": "worksheet / JS retained heap",
+            "value": 125.78,
+            "range": "125.78 .. 125.79",
+            "unit": "MB",
+            "extra": "compiler code and session, heap after GC"
+          },
+          {
+            "name": "worksheet / JS session heap",
+            "value": 107.01,
+            "range": "107.01 .. 107.01",
+            "unit": "MB",
+            "extra": "session only, excluding the compiler's code"
+          },
+          {
+            "name": "worksheet / JS retained RSS",
+            "value": 396.73,
+            "range": "395.97 .. 398.81",
+            "unit": "MB",
+            "extra": "RSS increase over an empty Node.js process"
+          },
+          {
+            "name": "worksheet / JS peak RSS",
+            "value": 448.75,
+            "range": "446.83 .. 449.89",
             "unit": "MB"
           }
         ]
