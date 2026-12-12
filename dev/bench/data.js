@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797075120829,
+  "lastUpdate": 1797075122442,
   "repoUrl": "https://github.com/hkust-taco/mlscript",
   "entries": {
     "Time": [
@@ -1127,6 +1127,112 @@ window.BENCHMARK_DATA = {
             "name": "worksheet / JS peak RSS",
             "value": 448.55,
             "range": "446.28 .. 449.48",
+            "unit": "MB"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "lionel.parreaux@gmail.com",
+            "name": "Lionel Parreaux",
+            "username": "LPTK"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "b05ded875764c687968263e6fafdd47e25dd462d",
+          "message": "Keep cross-file calls when the inliner cannot link a captured local (#686)\n\nCo-authored-by: OpenAI Codex <codex@openai.com>",
+          "timestamp": "2026-12-12T19:27:23+08:00",
+          "tree_id": "d3e7047f8b588e59e1ec2d931775f1efacacf831",
+          "url": "https://github.com/hkust-taco/mlscript/commit/b05ded875764c687968263e6fafdd47e25dd462d"
+        },
+        "date": 1797075122253,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "parsing / compile / JVM cold peak RSS",
+            "value": 760.44,
+            "range": "753.88 .. 779.14",
+            "unit": "MB"
+          },
+          {
+            "name": "parsing / compile / JVM warm peak RSS",
+            "value": 1564.12,
+            "unit": "MB"
+          },
+          {
+            "name": "parsing / compile / JS peak RSS",
+            "value": 1233.67,
+            "unit": "MB"
+          },
+          {
+            "name": "parsing / run / peak RSS",
+            "value": 257.09,
+            "unit": "MB"
+          },
+          {
+            "name": "nofib / compile / JVM cold peak RSS",
+            "value": 774.64,
+            "range": "741.67 .. 775.86",
+            "unit": "MB"
+          },
+          {
+            "name": "nofib / compile / JVM warm peak RSS",
+            "value": 1723.84,
+            "unit": "MB"
+          },
+          {
+            "name": "nofib / compile / JS peak RSS",
+            "value": 1231.45,
+            "unit": "MB"
+          },
+          {
+            "name": "nofib / run / peak RSS",
+            "value": 312.84,
+            "unit": "MB"
+          },
+          {
+            "name": "worksheet / JVM retained heap",
+            "value": 39.43,
+            "range": "39.42 .. 39.45",
+            "unit": "MB",
+            "extra": "heap after GC, minus the heap before loading"
+          },
+          {
+            "name": "worksheet / JVM peak RSS",
+            "value": 377.67,
+            "range": "377.52 .. 387.47",
+            "unit": "MB"
+          },
+          {
+            "name": "worksheet / JS retained heap",
+            "value": 125.8,
+            "range": "125.78 .. 125.8",
+            "unit": "MB",
+            "extra": "compiler code and session, heap after GC"
+          },
+          {
+            "name": "worksheet / JS session heap",
+            "value": 107.03,
+            "range": "107.01 .. 107.03",
+            "unit": "MB",
+            "extra": "session only, excluding the compiler's code"
+          },
+          {
+            "name": "worksheet / JS retained RSS",
+            "value": 395.91,
+            "range": "395.48 .. 397.03",
+            "unit": "MB",
+            "extra": "RSS increase over an empty Node.js process"
+          },
+          {
+            "name": "worksheet / JS peak RSS",
+            "value": 448.19,
+            "range": "446.45 .. 448.94",
             "unit": "MB"
           }
         ]
