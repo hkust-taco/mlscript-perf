@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797046247396,
+  "lastUpdate": 1797046249311,
   "repoUrl": "https://github.com/hkust-taco/mlscript",
   "entries": {
     "Time": [
@@ -234,6 +234,114 @@ window.BENCHMARK_DATA = {
             "range": "1762.72 .. 1777.68",
             "unit": "ms",
             "extra": "loading the compiler and the session"
+          }
+        ]
+      }
+    ],
+    "Memory": [
+      {
+        "commit": {
+          "author": {
+            "email": "lionel.parreaux@gmail.com",
+            "name": "Lionel Parreaux",
+            "username": "LPTK"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "266da4b18480f260637f38c04ce99983dbfcbe2e",
+          "message": "Publish a dashboard page and a new comment for every PR performance run (#660)\n\nCo-authored-by: Claude <noreply@anthropic.com>\nCo-authored-by: Codex <codex@openai.com>",
+          "timestamp": "2026-12-12T11:26:15+08:00",
+          "tree_id": "f8cd5a89d1e0a46ea7133b2fec54ce1616325bcb",
+          "url": "https://github.com/hkust-taco/mlscript/commit/266da4b18480f260637f38c04ce99983dbfcbe2e"
+        },
+        "date": 1797046249029,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "parsing / compile / JVM cold peak RSS",
+            "value": 784.92,
+            "range": "773.31 .. 805.19",
+            "unit": "MB"
+          },
+          {
+            "name": "parsing / compile / JVM warm peak RSS",
+            "value": 1541.38,
+            "unit": "MB"
+          },
+          {
+            "name": "parsing / compile / JS peak RSS",
+            "value": 2201.5,
+            "unit": "MB"
+          },
+          {
+            "name": "parsing / run / peak RSS",
+            "value": 257.95,
+            "unit": "MB"
+          },
+          {
+            "name": "nofib / compile / JVM cold peak RSS",
+            "value": 750.3,
+            "range": "747.62 .. 751.31",
+            "unit": "MB"
+          },
+          {
+            "name": "nofib / compile / JVM warm peak RSS",
+            "value": 1476.62,
+            "unit": "MB"
+          },
+          {
+            "name": "nofib / compile / JS peak RSS",
+            "value": 1175.34,
+            "unit": "MB"
+          },
+          {
+            "name": "nofib / run / peak RSS",
+            "value": 218.56,
+            "unit": "MB"
+          },
+          {
+            "name": "worksheet / JVM retained heap",
+            "value": 39.36,
+            "range": "39.24 .. 39.49",
+            "unit": "MB",
+            "extra": "heap after GC, minus the heap before loading"
+          },
+          {
+            "name": "worksheet / JVM peak RSS",
+            "value": 380.78,
+            "range": "374.22 .. 385.05",
+            "unit": "MB"
+          },
+          {
+            "name": "worksheet / JS retained heap",
+            "value": 125.78,
+            "range": "125.77 .. 125.8",
+            "unit": "MB",
+            "extra": "compiler code and session, heap after GC"
+          },
+          {
+            "name": "worksheet / JS session heap",
+            "value": 107.02,
+            "range": "107.01 .. 107.03",
+            "unit": "MB",
+            "extra": "session only, excluding the compiler's code"
+          },
+          {
+            "name": "worksheet / JS retained RSS",
+            "value": 396.33,
+            "range": "395.5 .. 397.42",
+            "unit": "MB",
+            "extra": "RSS increase over an empty Node.js process"
+          },
+          {
+            "name": "worksheet / JS peak RSS",
+            "value": 448.41,
+            "range": "448.03 .. 449.38",
+            "unit": "MB"
           }
         ]
       }
