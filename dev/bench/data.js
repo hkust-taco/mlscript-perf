@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797077490362,
+  "lastUpdate": 1797077492058,
   "repoUrl": "https://github.com/hkust-taco/mlscript",
   "entries": {
     "Time": [
@@ -1350,6 +1350,112 @@ window.BENCHMARK_DATA = {
             "name": "worksheet / JS peak RSS",
             "value": 448.19,
             "range": "446.45 .. 448.94",
+            "unit": "MB"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "codex@openai.com",
+            "name": "OpenAI Codex",
+            "username": "codex"
+          },
+          "committer": {
+            "email": "codex@openai.com",
+            "name": "OpenAI Codex",
+            "username": "codex"
+          },
+          "distinct": true,
+          "id": "e6aac97ecdcf13b57329c89f63d7511b25d6be3d",
+          "message": "Use the shared Prelude module for Wasm intrinsic paths\n\nLower the wasm namespace to a member reference that both backends recognize across compilation units. This keeps inlined instructions independent of file-local temporaries and lets the cross-file inliner reject all captured temporaries without a Wasm exception.\n\nGive the worksheet host its own JavaScript binding for the support library and refresh debug output affected by the removed symbol allocation.",
+          "timestamp": "2026-12-12T20:06:18+08:00",
+          "tree_id": "7dafe7237bbb684f3935f1e7b05c8e9f98d8363b",
+          "url": "https://github.com/hkust-taco/mlscript/commit/e6aac97ecdcf13b57329c89f63d7511b25d6be3d"
+        },
+        "date": 1797077491866,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "parsing / compile / JVM cold peak RSS",
+            "value": 753.88,
+            "range": "750.58 .. 777.02",
+            "unit": "MB"
+          },
+          {
+            "name": "parsing / compile / JVM warm peak RSS",
+            "value": 1484.25,
+            "unit": "MB"
+          },
+          {
+            "name": "parsing / compile / JS peak RSS",
+            "value": 1725.17,
+            "unit": "MB"
+          },
+          {
+            "name": "parsing / run / peak RSS",
+            "value": 257.12,
+            "unit": "MB"
+          },
+          {
+            "name": "nofib / compile / JVM cold peak RSS",
+            "value": 764.31,
+            "range": "754.84 .. 765.36",
+            "unit": "MB"
+          },
+          {
+            "name": "nofib / compile / JVM warm peak RSS",
+            "value": 1506.22,
+            "unit": "MB"
+          },
+          {
+            "name": "nofib / compile / JS peak RSS",
+            "value": 1222.08,
+            "unit": "MB"
+          },
+          {
+            "name": "nofib / run / peak RSS",
+            "value": 218.42,
+            "unit": "MB"
+          },
+          {
+            "name": "worksheet / JVM retained heap",
+            "value": 39.29,
+            "range": "39.24 .. 39.55",
+            "unit": "MB",
+            "extra": "heap after GC, minus the heap before loading"
+          },
+          {
+            "name": "worksheet / JVM peak RSS",
+            "value": 379.8,
+            "range": "375.94 .. 380.41",
+            "unit": "MB"
+          },
+          {
+            "name": "worksheet / JS retained heap",
+            "value": 125.69,
+            "range": "125.67 .. 125.73",
+            "unit": "MB",
+            "extra": "compiler code and session, heap after GC"
+          },
+          {
+            "name": "worksheet / JS session heap",
+            "value": 106.91,
+            "range": "106.9 .. 106.95",
+            "unit": "MB",
+            "extra": "session only, excluding the compiler's code"
+          },
+          {
+            "name": "worksheet / JS retained RSS",
+            "value": 394.42,
+            "range": "393.64 .. 395.03",
+            "unit": "MB",
+            "extra": "RSS increase over an empty Node.js process"
+          },
+          {
+            "name": "worksheet / JS peak RSS",
+            "value": 445.52,
+            "range": "444.7 .. 447.44",
             "unit": "MB"
           }
         ]
