@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797067917272,
+  "lastUpdate": 1797067918835,
   "repoUrl": "https://github.com/hkust-taco/mlscript",
   "entries": {
     "Time": [
@@ -904,6 +904,112 @@ window.BENCHMARK_DATA = {
             "name": "worksheet / JS peak RSS",
             "value": 448.75,
             "range": "446.83 .. 449.89",
+            "unit": "MB"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "lionel.parreaux@gmail.com",
+            "name": "Lionel Parreaux",
+            "username": "LPTK"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "3ddfe6efa8cb283150afb26f2c9bb8c4d5800183",
+          "message": "Preserve JavaScript module initializer effects without top-level returns (#674)\n\nAdapt the compiler work from hkust-taco/mlscript#367 by Luyu Cheng and contributors.\n\nCo-authored-by: OpenAI Codex <codex@openai.com>",
+          "timestamp": "2026-12-12T17:02:17+08:00",
+          "tree_id": "2420f39764736f8ca0f404bffa95b314d865625b",
+          "url": "https://github.com/hkust-taco/mlscript/commit/3ddfe6efa8cb283150afb26f2c9bb8c4d5800183"
+        },
+        "date": 1797067918681,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "parsing / compile / JVM cold peak RSS",
+            "value": 760.62,
+            "range": "756.19 .. 788.58",
+            "unit": "MB"
+          },
+          {
+            "name": "parsing / compile / JVM warm peak RSS",
+            "value": 1585.98,
+            "unit": "MB"
+          },
+          {
+            "name": "parsing / compile / JS peak RSS",
+            "value": 2051.94,
+            "unit": "MB"
+          },
+          {
+            "name": "parsing / run / peak RSS",
+            "value": 259.22,
+            "unit": "MB"
+          },
+          {
+            "name": "nofib / compile / JVM cold peak RSS",
+            "value": 781.84,
+            "range": "743.88 .. 789.16",
+            "unit": "MB"
+          },
+          {
+            "name": "nofib / compile / JVM warm peak RSS",
+            "value": 1436.53,
+            "unit": "MB"
+          },
+          {
+            "name": "nofib / compile / JS peak RSS",
+            "value": 1221.06,
+            "unit": "MB"
+          },
+          {
+            "name": "nofib / run / peak RSS",
+            "value": 218.73,
+            "unit": "MB"
+          },
+          {
+            "name": "worksheet / JVM retained heap",
+            "value": 39.4,
+            "range": "39.3 .. 39.5",
+            "unit": "MB",
+            "extra": "heap after GC, minus the heap before loading"
+          },
+          {
+            "name": "worksheet / JVM peak RSS",
+            "value": 376.28,
+            "range": "373.31 .. 380.41",
+            "unit": "MB"
+          },
+          {
+            "name": "worksheet / JS retained heap",
+            "value": 125.81,
+            "range": "125.79 .. 125.81",
+            "unit": "MB",
+            "extra": "compiler code and session, heap after GC"
+          },
+          {
+            "name": "worksheet / JS session heap",
+            "value": 107.03,
+            "range": "107.01 .. 107.04",
+            "unit": "MB",
+            "extra": "session only, excluding the compiler's code"
+          },
+          {
+            "name": "worksheet / JS retained RSS",
+            "value": 396.03,
+            "range": "395.78 .. 396.91",
+            "unit": "MB",
+            "extra": "RSS increase over an empty Node.js process"
+          },
+          {
+            "name": "worksheet / JS peak RSS",
+            "value": 448.55,
+            "range": "446.28 .. 449.48",
             "unit": "MB"
           }
         ]
