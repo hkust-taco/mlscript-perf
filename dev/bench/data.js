@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797302692329,
+  "lastUpdate": 1797302693912,
   "repoUrl": "https://github.com/hkust-taco/mlscript",
   "entries": {
     "Time": [
@@ -2394,6 +2394,160 @@ window.BENCHMARK_DATA = {
             "name": "worksheet / JS peak RSS",
             "value": 448.67,
             "range": "446.3 .. 452.17",
+            "unit": "MB"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "lionel.parreaux@gmail.com",
+            "name": "Lionel Parreaux",
+            "username": "LPTK"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "e74d32b2728f9479726a716a69e6c83e9c798c8c",
+          "message": "Resolve host packages, Node builtins and HTTP imports (#680)\n\nCo-authored-by: OpenAI Codex <codex@openai.com>\nCo-authored-by: Claude <noreply@anthropic.com>",
+          "timestamp": "2026-12-15T10:34:59+08:00",
+          "tree_id": "f2689f4e08ecdf65b11ecbca848fd68bde98c78d",
+          "url": "https://github.com/hkust-taco/mlscript/commit/e74d32b2728f9479726a716a69e6c83e9c798c8c"
+        },
+        "date": 1797302693729,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "parsing / compile / JVM cold peak RSS",
+            "value": 775.53,
+            "range": "755.84 .. 803.78",
+            "unit": "MB"
+          },
+          {
+            "name": "parsing / compile / JVM allocated",
+            "value": 2132,
+            "range": "2121.79 .. 2153.16",
+            "unit": "MB",
+            "extra": "bytes allocated by a warm compilation"
+          },
+          {
+            "name": "parsing / compile / JVM warm peak RSS",
+            "value": 1556.89,
+            "range": "1462.28 .. 1623.42",
+            "unit": "MB"
+          },
+          {
+            "name": "parsing / compile / JVM retained heap",
+            "value": 140.95,
+            "range": "140.78 .. 141.13",
+            "unit": "MB",
+            "extra": "heap held by a compilation's context, after GC"
+          },
+          {
+            "name": "parsing / compile / JS peak RSS",
+            "value": 1679.16,
+            "range": "896.83 .. 2189.06",
+            "unit": "MB"
+          },
+          {
+            "name": "parsing / compile / JS retained heap",
+            "value": 361.78,
+            "range": "361.78 .. 361.79",
+            "unit": "MB",
+            "extra": "heap held by a compilation's context, after GC"
+          },
+          {
+            "name": "parsing / run / peak RSS",
+            "value": 255.66,
+            "range": "251.09 .. 257.45",
+            "unit": "MB"
+          },
+          {
+            "name": "nofib / compile / JVM cold peak RSS",
+            "value": 757.31,
+            "range": "733.05 .. 760.33",
+            "unit": "MB"
+          },
+          {
+            "name": "nofib / compile / JVM allocated",
+            "value": 1871.57,
+            "range": "1863.25 .. 1881.51",
+            "unit": "MB",
+            "extra": "bytes allocated by a warm compilation"
+          },
+          {
+            "name": "nofib / compile / JVM warm peak RSS",
+            "value": 1567.78,
+            "range": "1497.8 .. 1628.78",
+            "unit": "MB"
+          },
+          {
+            "name": "nofib / compile / JVM retained heap",
+            "value": 144.34,
+            "range": "144.18 .. 144.49",
+            "unit": "MB",
+            "extra": "heap held by a compilation's context, after GC"
+          },
+          {
+            "name": "nofib / compile / JS peak RSS",
+            "value": 1220.25,
+            "range": "1219.27 .. 1239.02",
+            "unit": "MB"
+          },
+          {
+            "name": "nofib / compile / JS retained heap",
+            "value": 366.63,
+            "range": "366.63 .. 366.63",
+            "unit": "MB",
+            "extra": "heap held by a compilation's context, after GC"
+          },
+          {
+            "name": "nofib / run / peak RSS",
+            "value": 217.2,
+            "range": "216.94 .. 217.33",
+            "unit": "MB"
+          },
+          {
+            "name": "worksheet / JVM retained heap",
+            "value": 39.34,
+            "range": "39.3 .. 39.39",
+            "unit": "MB",
+            "extra": "heap after GC, minus the heap before loading"
+          },
+          {
+            "name": "worksheet / JVM peak RSS",
+            "value": 383.77,
+            "range": "375.38 .. 389.45",
+            "unit": "MB"
+          },
+          {
+            "name": "worksheet / JS retained heap",
+            "value": 125.8,
+            "range": "125.79 .. 125.82",
+            "unit": "MB",
+            "extra": "compiler code and session, heap after GC"
+          },
+          {
+            "name": "worksheet / JS session heap",
+            "value": 106.97,
+            "range": "106.96 .. 106.99",
+            "unit": "MB",
+            "extra": "session only, excluding the compiler's code"
+          },
+          {
+            "name": "worksheet / JS retained RSS",
+            "value": 396.17,
+            "range": "395.28 .. 397.67",
+            "unit": "MB",
+            "extra": "RSS increase over an empty Node.js process"
+          },
+          {
+            "name": "worksheet / JS peak RSS",
+            "value": 446.97,
+            "range": "445.62 .. 450.06",
             "unit": "MB"
           }
         ]
