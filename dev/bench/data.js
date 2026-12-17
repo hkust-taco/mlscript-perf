@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797484491681,
+  "lastUpdate": 1797484493976,
   "repoUrl": "https://github.com/hkust-taco/mlscript",
   "entries": {
     "Time": [
@@ -4788,6 +4788,174 @@ window.BENCHMARK_DATA = {
             "name": "worksheet / JS peak RSS",
             "value": 447.27,
             "range": "446.73 .. 451.64",
+            "unit": "MB"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "walkin_danger@hotmail.com",
+            "name": "Beehtrix",
+            "username": "Beehtrix"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "81a4f10f3e4af46d8c46edc0378b3531cfb306bd",
+          "message": "fix(codegen): forget a stale literal when a variable is reassigned (#661) (#673)\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>\nCo-authored-by: OpenAI Codex <codex@openai.com>",
+          "timestamp": "2026-12-17T12:25:20+08:00",
+          "tree_id": "37a104dfabe54d5ccffd37f0b31faee38bbdd88f",
+          "url": "https://github.com/hkust-taco/mlscript/commit/81a4f10f3e4af46d8c46edc0378b3531cfb306bd"
+        },
+        "date": 1797484493164,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "parsing / compile / JVM cold peak RSS",
+            "value": 751.12,
+            "range": "749.83 .. 758.92",
+            "unit": "MB"
+          },
+          {
+            "name": "parsing / compile / JVM allocated",
+            "value": 2133.19,
+            "range": "2119.19 .. 2159.84",
+            "unit": "MB",
+            "extra": "bytes allocated after 3 warm-up compilations"
+          },
+          {
+            "name": "parsing / compile / JVM allocated (40 warm-ups)",
+            "value": 2136.28,
+            "range": "2116.26 .. 2156.16",
+            "unit": "MB",
+            "extra": "bytes allocated after 40 warm-up compilations"
+          },
+          {
+            "name": "parsing / compile / JVM warm peak RSS",
+            "value": 1669.55,
+            "range": "1565.33 .. 1773.78",
+            "unit": "MB"
+          },
+          {
+            "name": "parsing / compile / JVM retained heap",
+            "value": 140.75,
+            "range": "140.75 .. 140.76",
+            "unit": "MB",
+            "extra": "heap held by a compilation's context, after GC"
+          },
+          {
+            "name": "parsing / compile / JS peak RSS",
+            "value": 1710.61,
+            "range": "1231.2 .. 2132.28",
+            "unit": "MB"
+          },
+          {
+            "name": "parsing / compile / JS retained heap",
+            "value": 361.42,
+            "range": "361.41 .. 361.44",
+            "unit": "MB",
+            "extra": "heap held by a compilation's context, after GC"
+          },
+          {
+            "name": "parsing / run / peak RSS",
+            "value": 254.83,
+            "range": "254.77 .. 255.19",
+            "unit": "MB"
+          },
+          {
+            "name": "nofib / compile / JVM cold peak RSS",
+            "value": 768.53,
+            "range": "731.8 .. 776.77",
+            "unit": "MB"
+          },
+          {
+            "name": "nofib / compile / JVM allocated",
+            "value": 1871.64,
+            "range": "1869.18 .. 1879.27",
+            "unit": "MB",
+            "extra": "bytes allocated after 3 warm-up compilations"
+          },
+          {
+            "name": "nofib / compile / JVM allocated (40 warm-ups)",
+            "value": 1866.95,
+            "range": "1866.57 .. 1867.35",
+            "unit": "MB",
+            "extra": "bytes allocated after 40 warm-up compilations"
+          },
+          {
+            "name": "nofib / compile / JVM warm peak RSS",
+            "value": 1794.01,
+            "range": "1732.75 .. 1855.27",
+            "unit": "MB"
+          },
+          {
+            "name": "nofib / compile / JVM retained heap",
+            "value": 144.34,
+            "range": "144.2 .. 144.47",
+            "unit": "MB",
+            "extra": "heap held by a compilation's context, after GC"
+          },
+          {
+            "name": "nofib / compile / JS peak RSS",
+            "value": 1217.59,
+            "range": "1167.72 .. 1233.16",
+            "unit": "MB"
+          },
+          {
+            "name": "nofib / compile / JS retained heap",
+            "value": 366.71,
+            "range": "366.71 .. 366.71",
+            "unit": "MB",
+            "extra": "heap held by a compilation's context, after GC"
+          },
+          {
+            "name": "nofib / run / peak RSS",
+            "value": 216.59,
+            "range": "216.25 .. 217.25",
+            "unit": "MB"
+          },
+          {
+            "name": "worksheet / JVM retained heap",
+            "value": 39.29,
+            "range": "39.27 .. 39.43",
+            "unit": "MB",
+            "extra": "heap after GC, minus the heap before loading"
+          },
+          {
+            "name": "worksheet / JVM peak RSS",
+            "value": 366.75,
+            "range": "363.94 .. 380.81",
+            "unit": "MB"
+          },
+          {
+            "name": "worksheet / JS retained heap",
+            "value": 126.24,
+            "range": "126.24 .. 126.25",
+            "unit": "MB",
+            "extra": "compiler code and session, heap after GC"
+          },
+          {
+            "name": "worksheet / JS session heap",
+            "value": 107.1,
+            "range": "107.1 .. 107.1",
+            "unit": "MB",
+            "extra": "session only, excluding the compiler's code"
+          },
+          {
+            "name": "worksheet / JS retained RSS",
+            "value": 396.86,
+            "range": "395.3 .. 398.36",
+            "unit": "MB",
+            "extra": "RSS increase over an empty Node.js process"
+          },
+          {
+            "name": "worksheet / JS peak RSS",
+            "value": 447.28,
+            "range": "446.0 .. 449.64",
             "unit": "MB"
           }
         ]
