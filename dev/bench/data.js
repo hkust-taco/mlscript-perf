@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797470828646,
+  "lastUpdate": 1797476115086,
   "repoUrl": "https://github.com/hkust-taco/mlscript",
   "entries": {
     "Time": [
@@ -2091,6 +2091,139 @@ window.BENCHMARK_DATA = {
             "name": "worksheet / load / JS",
             "value": 1763.74,
             "range": "1762.24 .. 1766.34",
+            "unit": "ms",
+            "extra": "loading the compiler and the session"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "noreply@anthropic.com",
+            "name": "Claude Opus 5.5",
+            "username": "claude"
+          },
+          "committer": {
+            "email": "lionel.parreaux@gmail.com",
+            "name": "Lionel Parreaux",
+            "username": "LPTK"
+          },
+          "distinct": true,
+          "id": "6dfc7a48b67d6b77f8541eb67d69aed22462b02d",
+          "message": "Pin stale literal facts in switch fallthrough analysis\n\nPostCondAnalysis keeps an earlier literal fact about a variable when a\nlater write may have replaced it, in two cases that #673 leaves open:\n\n- Joining branches drops a variable written in only one branch, so the\n  fact from before the match survives.\n- Label bodies are not traversed, so a write inside a loop leaves the\n  earlier fact in place.\n\nIn both, SpecializedSwitch lets case 0 fall through into case 1 although\nthe scrutinee no longer holds 1. Pin both with :fixme probes.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+          "timestamp": "2026-12-17T10:25:26+08:00",
+          "tree_id": "e56c218556449b59b0a9f5dbde761c8cd793b2b3",
+          "url": "https://github.com/hkust-taco/mlscript/commit/6dfc7a48b67d6b77f8541eb67d69aed22462b02d"
+        },
+        "date": 1797476114798,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "parsing / compile / JVM cold (process)",
+            "value": 5951.6,
+            "range": "5930.11 .. 5960.93",
+            "unit": "ms",
+            "extra": "fresh JVM, including startup"
+          },
+          {
+            "name": "parsing / compile / JVM cold",
+            "value": 5783.95,
+            "range": "5781.56 .. 5801.46",
+            "unit": "ms",
+            "extra": "first compilation in a fresh JVM"
+          },
+          {
+            "name": "parsing / compile / JVM warm",
+            "value": 1691.14,
+            "range": "1619.35 .. 1910.73",
+            "unit": "ms",
+            "extra": "after 3 warm-up compilations"
+          },
+          {
+            "name": "parsing / compile / JVM warm (40 warm-ups)",
+            "value": 1530.85,
+            "range": "1492.8 .. 1569.03",
+            "unit": "ms",
+            "extra": "after 40 warm-up compilations"
+          },
+          {
+            "name": "parsing / compile / JS cold",
+            "value": 8028.39,
+            "range": "7800.06 .. 8047.5",
+            "unit": "ms",
+            "extra": "first compilation after loading the compiler"
+          },
+          {
+            "name": "parsing / compile / JS warm",
+            "value": 6626.23,
+            "range": "6516.36 .. 6940.57",
+            "unit": "ms"
+          },
+          {
+            "name": "parsing / run / JS",
+            "value": 173.29,
+            "range": "169.35 .. 190.27",
+            "unit": "ms",
+            "extra": "after 3 warm-up runs"
+          },
+          {
+            "name": "nofib / compile / JVM cold (process)",
+            "value": 5993.73,
+            "range": "5974.3 .. 6027.74",
+            "unit": "ms",
+            "extra": "fresh JVM, including startup"
+          },
+          {
+            "name": "nofib / compile / JVM cold",
+            "value": 5826.37,
+            "range": "5800.03 .. 5859.33",
+            "unit": "ms",
+            "extra": "first compilation in a fresh JVM"
+          },
+          {
+            "name": "nofib / compile / JVM warm",
+            "value": 1558.78,
+            "range": "1500.8 .. 1740.0",
+            "unit": "ms",
+            "extra": "after 3 warm-up compilations"
+          },
+          {
+            "name": "nofib / compile / JVM warm (40 warm-ups)",
+            "value": 1421.22,
+            "range": "1394.14 .. 1452.07",
+            "unit": "ms",
+            "extra": "after 40 warm-up compilations"
+          },
+          {
+            "name": "nofib / compile / JS cold",
+            "value": 7188.39,
+            "range": "7152.73 .. 7190.67",
+            "unit": "ms",
+            "extra": "first compilation after loading the compiler"
+          },
+          {
+            "name": "nofib / compile / JS warm",
+            "value": 6032.94,
+            "range": "5898.21 .. 6105.08",
+            "unit": "ms"
+          },
+          {
+            "name": "nofib / run / JS",
+            "value": 388.21,
+            "range": "379.23 .. 398.18",
+            "unit": "ms",
+            "extra": "after 3 warm-up runs"
+          },
+          {
+            "name": "worksheet / load / JVM",
+            "value": 2734.69,
+            "range": "2731.61 .. 2742.43",
+            "unit": "ms"
+          },
+          {
+            "name": "worksheet / load / JS",
+            "value": 1767.02,
+            "range": "1757.19 .. 1773.17",
             "unit": "ms",
             "extra": "loading the compiler and the session"
           }
