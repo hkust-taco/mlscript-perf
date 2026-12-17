@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797476115086,
+  "lastUpdate": 1797476116977,
   "repoUrl": "https://github.com/hkust-taco/mlscript",
   "entries": {
     "Time": [
@@ -4487,6 +4487,174 @@ window.BENCHMARK_DATA = {
             "name": "worksheet / JS peak RSS",
             "value": 449.69,
             "range": "447.31 .. 451.56",
+            "unit": "MB"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "noreply@anthropic.com",
+            "name": "Claude Opus 5.5",
+            "username": "claude"
+          },
+          "committer": {
+            "email": "lionel.parreaux@gmail.com",
+            "name": "Lionel Parreaux",
+            "username": "LPTK"
+          },
+          "distinct": true,
+          "id": "6dfc7a48b67d6b77f8541eb67d69aed22462b02d",
+          "message": "Pin stale literal facts in switch fallthrough analysis\n\nPostCondAnalysis keeps an earlier literal fact about a variable when a\nlater write may have replaced it, in two cases that #673 leaves open:\n\n- Joining branches drops a variable written in only one branch, so the\n  fact from before the match survives.\n- Label bodies are not traversed, so a write inside a loop leaves the\n  earlier fact in place.\n\nIn both, SpecializedSwitch lets case 0 fall through into case 1 although\nthe scrutinee no longer holds 1. Pin both with :fixme probes.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+          "timestamp": "2026-12-17T10:25:26+08:00",
+          "tree_id": "e56c218556449b59b0a9f5dbde761c8cd793b2b3",
+          "url": "https://github.com/hkust-taco/mlscript/commit/6dfc7a48b67d6b77f8541eb67d69aed22462b02d"
+        },
+        "date": 1797476116730,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "parsing / compile / JVM cold peak RSS",
+            "value": 772.58,
+            "range": "749.59 .. 775.8",
+            "unit": "MB"
+          },
+          {
+            "name": "parsing / compile / JVM allocated",
+            "value": 2128.95,
+            "range": "2125.67 .. 2138.75",
+            "unit": "MB",
+            "extra": "bytes allocated after 3 warm-up compilations"
+          },
+          {
+            "name": "parsing / compile / JVM allocated (40 warm-ups)",
+            "value": 2123.73,
+            "range": "2122.69 .. 2124.75",
+            "unit": "MB",
+            "extra": "bytes allocated after 40 warm-up compilations"
+          },
+          {
+            "name": "parsing / compile / JVM warm peak RSS",
+            "value": 1681.35,
+            "range": "1634.67 .. 1728.03",
+            "unit": "MB"
+          },
+          {
+            "name": "parsing / compile / JVM retained heap",
+            "value": 140.93,
+            "range": "140.92 .. 140.94",
+            "unit": "MB",
+            "extra": "heap held by a compilation's context, after GC"
+          },
+          {
+            "name": "parsing / compile / JS peak RSS",
+            "value": 1694.84,
+            "range": "1672.44 .. 2133.28",
+            "unit": "MB"
+          },
+          {
+            "name": "parsing / compile / JS retained heap",
+            "value": 361.43,
+            "range": "361.4 .. 361.46",
+            "unit": "MB",
+            "extra": "heap held by a compilation's context, after GC"
+          },
+          {
+            "name": "parsing / run / peak RSS",
+            "value": 256.95,
+            "range": "255.55 .. 257.48",
+            "unit": "MB"
+          },
+          {
+            "name": "nofib / compile / JVM cold peak RSS",
+            "value": 757.52,
+            "range": "756.67 .. 767.41",
+            "unit": "MB"
+          },
+          {
+            "name": "nofib / compile / JVM allocated",
+            "value": 1874.88,
+            "range": "1871.07 .. 1883.18",
+            "unit": "MB",
+            "extra": "bytes allocated after 3 warm-up compilations"
+          },
+          {
+            "name": "nofib / compile / JVM allocated (40 warm-ups)",
+            "value": 1870.57,
+            "range": "1868.39 .. 1872.73",
+            "unit": "MB",
+            "extra": "bytes allocated after 40 warm-up compilations"
+          },
+          {
+            "name": "nofib / compile / JVM warm peak RSS",
+            "value": 1794.19,
+            "range": "1751.67 .. 1836.7",
+            "unit": "MB"
+          },
+          {
+            "name": "nofib / compile / JVM retained heap",
+            "value": 144.27,
+            "range": "144.19 .. 144.34",
+            "unit": "MB",
+            "extra": "heap held by a compilation's context, after GC"
+          },
+          {
+            "name": "nofib / compile / JS peak RSS",
+            "value": 1170.39,
+            "range": "1165.92 .. 1238.16",
+            "unit": "MB"
+          },
+          {
+            "name": "nofib / compile / JS retained heap",
+            "value": 366.7,
+            "range": "366.7 .. 366.71",
+            "unit": "MB",
+            "extra": "heap held by a compilation's context, after GC"
+          },
+          {
+            "name": "nofib / run / peak RSS",
+            "value": 216.92,
+            "range": "216.8 .. 217.67",
+            "unit": "MB"
+          },
+          {
+            "name": "worksheet / JVM retained heap",
+            "value": 39.34,
+            "range": "39.29 .. 39.37",
+            "unit": "MB",
+            "extra": "heap after GC, minus the heap before loading"
+          },
+          {
+            "name": "worksheet / JVM peak RSS",
+            "value": 367.3,
+            "range": "366.7 .. 371.77",
+            "unit": "MB"
+          },
+          {
+            "name": "worksheet / JS retained heap",
+            "value": 126.27,
+            "range": "126.26 .. 126.28",
+            "unit": "MB",
+            "extra": "compiler code and session, heap after GC"
+          },
+          {
+            "name": "worksheet / JS session heap",
+            "value": 107.12,
+            "range": "107.12 .. 107.13",
+            "unit": "MB",
+            "extra": "session only, excluding the compiler's code"
+          },
+          {
+            "name": "worksheet / JS retained RSS",
+            "value": 396.5,
+            "range": "395.91 .. 399.61",
+            "unit": "MB",
+            "extra": "RSS increase over an empty Node.js process"
+          },
+          {
+            "name": "worksheet / JS peak RSS",
+            "value": 447.27,
+            "range": "446.73 .. 451.64",
             "unit": "MB"
           }
         ]
