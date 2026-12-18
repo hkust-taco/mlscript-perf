@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797572020534,
+  "lastUpdate": 1797572022783,
   "repoUrl": "https://github.com/hkust-taco/mlscript",
   "entries": {
     "Time": [
@@ -7196,6 +7196,174 @@ window.BENCHMARK_DATA = {
             "name": "worksheet / JS peak RSS",
             "value": 450.92,
             "range": "450.44 .. 451.27",
+            "unit": "MB"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "codex@openai.com",
+            "name": "OpenAI Codex",
+            "username": "codex"
+          },
+          "committer": {
+            "email": "lionel.parreaux@gmail.com",
+            "name": "Lionel Parreaux",
+            "username": "LPTK"
+          },
+          "distinct": true,
+          "id": "a5b1f28c682489c1d98d35b05f86dd9f8aab7fc8",
+          "message": "Count repeated parser stack visits in ordinary and compiled matching",
+          "timestamp": "2026-12-18T13:07:20+08:00",
+          "tree_id": "3401b423cd7ce55498bf9f302f8f40376331ae06",
+          "url": "https://github.com/hkust-taco/mlscript/commit/a5b1f28c682489c1d98d35b05f86dd9f8aab7fc8"
+        },
+        "date": 1797572022357,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "parsing / compile / JVM cold peak RSS",
+            "value": 752.16,
+            "range": "746.61 .. 789.2",
+            "unit": "MB"
+          },
+          {
+            "name": "parsing / compile / JVM allocated",
+            "value": 2139.82,
+            "range": "2133.69 .. 2148.41",
+            "unit": "MB",
+            "extra": "bytes allocated after 3 warm-up compilations"
+          },
+          {
+            "name": "parsing / compile / JVM allocated (40 warm-ups)",
+            "value": 2133.23,
+            "range": "2130.61 .. 2135.86",
+            "unit": "MB",
+            "extra": "bytes allocated after 40 warm-up compilations"
+          },
+          {
+            "name": "parsing / compile / JVM warm peak RSS",
+            "value": 1645.89,
+            "range": "1603.58 .. 1688.2",
+            "unit": "MB"
+          },
+          {
+            "name": "parsing / compile / JVM retained heap",
+            "value": 144.1,
+            "range": "144.08 .. 144.11",
+            "unit": "MB",
+            "extra": "heap held by a compilation's context, after GC"
+          },
+          {
+            "name": "parsing / compile / JS peak RSS",
+            "value": 1686.66,
+            "range": "895.7 .. 1689.41",
+            "unit": "MB"
+          },
+          {
+            "name": "parsing / compile / JS retained heap",
+            "value": 369.65,
+            "range": "369.63 .. 369.67",
+            "unit": "MB",
+            "extra": "heap held by a compilation's context, after GC"
+          },
+          {
+            "name": "parsing / run / peak RSS",
+            "value": 251.48,
+            "range": "251.36 .. 252.92",
+            "unit": "MB"
+          },
+          {
+            "name": "nofib / compile / JVM cold peak RSS",
+            "value": 755.84,
+            "range": "747.12 .. 757.06",
+            "unit": "MB"
+          },
+          {
+            "name": "nofib / compile / JVM allocated",
+            "value": 1882.57,
+            "range": "1877.38 .. 1890.69",
+            "unit": "MB",
+            "extra": "bytes allocated after 3 warm-up compilations"
+          },
+          {
+            "name": "nofib / compile / JVM allocated (40 warm-ups)",
+            "value": 1877.01,
+            "range": "1874.95 .. 1879.06",
+            "unit": "MB",
+            "extra": "bytes allocated after 40 warm-up compilations"
+          },
+          {
+            "name": "nofib / compile / JVM warm peak RSS",
+            "value": 1647.34,
+            "range": "1643.86 .. 1650.81",
+            "unit": "MB"
+          },
+          {
+            "name": "nofib / compile / JVM retained heap",
+            "value": 147.3,
+            "range": "147.27 .. 147.33",
+            "unit": "MB",
+            "extra": "heap held by a compilation's context, after GC"
+          },
+          {
+            "name": "nofib / compile / JS peak RSS",
+            "value": 1249.53,
+            "range": "1246.95 .. 1257.67",
+            "unit": "MB"
+          },
+          {
+            "name": "nofib / compile / JS retained heap",
+            "value": 371.31,
+            "range": "371.3 .. 371.32",
+            "unit": "MB",
+            "extra": "heap held by a compilation's context, after GC"
+          },
+          {
+            "name": "nofib / run / peak RSS",
+            "value": 216.61,
+            "range": "216.5 .. 217.03",
+            "unit": "MB"
+          },
+          {
+            "name": "worksheet / JVM retained heap",
+            "value": 40.23,
+            "range": "40.19 .. 40.24",
+            "unit": "MB",
+            "extra": "heap after GC, minus the heap before loading"
+          },
+          {
+            "name": "worksheet / JVM peak RSS",
+            "value": 383.53,
+            "range": "368.81 .. 386.41",
+            "unit": "MB"
+          },
+          {
+            "name": "worksheet / JS retained heap",
+            "value": 128.17,
+            "range": "128.16 .. 128.18",
+            "unit": "MB",
+            "extra": "compiler code and session, heap after GC"
+          },
+          {
+            "name": "worksheet / JS session heap",
+            "value": 108.95,
+            "range": "108.93 .. 108.96",
+            "unit": "MB",
+            "extra": "session only, excluding the compiler's code"
+          },
+          {
+            "name": "worksheet / JS retained RSS",
+            "value": 400.5,
+            "range": "400.36 .. 400.59",
+            "unit": "MB",
+            "extra": "RSS increase over an empty Node.js process"
+          },
+          {
+            "name": "worksheet / JS peak RSS",
+            "value": 451.16,
+            "range": "450.52 .. 451.59",
             "unit": "MB"
           }
         ]
