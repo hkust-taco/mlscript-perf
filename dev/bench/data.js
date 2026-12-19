@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797607042426,
+  "lastUpdate": 1797662750290,
   "repoUrl": "https://github.com/hkust-taco/mlscript",
   "entries": {
     "Time": [
@@ -4632,6 +4632,181 @@ window.BENCHMARK_DATA = {
             "name": "compiled / patterns / run / JS (8192)",
             "value": 12515.55,
             "range": "12456.2 .. 12602.23",
+            "unit": "us",
+            "extra": "geometric mean of per-workload times in microseconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "lionel.parreaux@gmail.com",
+            "name": "Lionel Parreaux",
+            "username": "LPTK"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "5ace427ef6271ba775a68af8160d7287780df4f3",
+          "message": "Defer pattern transformations until their results are needed (#708)\n\nCo-authored-by: OpenAI Codex <codex@openai.com>\nCo-authored-by: Claude <noreply@anthropic.com>",
+          "timestamp": "2026-12-19T14:00:01+08:00",
+          "tree_id": "34eeb57b225abc0f5f671ab556a115f56d50c46e",
+          "url": "https://github.com/hkust-taco/mlscript/commit/5ace427ef6271ba775a68af8160d7287780df4f3"
+        },
+        "date": 1797662749830,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "parsing / compile / JVM cold (process)",
+            "value": 6212.36,
+            "range": "6152.69 .. 6305.41",
+            "unit": "ms",
+            "extra": "fresh JVM, including startup"
+          },
+          {
+            "name": "parsing / compile / JVM cold",
+            "value": 6024.79,
+            "range": "6001.86 .. 6154.53",
+            "unit": "ms",
+            "extra": "first compilation in a fresh JVM"
+          },
+          {
+            "name": "parsing / compile / JVM warm",
+            "value": 1545.97,
+            "range": "1440.2 .. 1801.19",
+            "unit": "ms",
+            "extra": "after 3 warm-up compilations"
+          },
+          {
+            "name": "parsing / compile / JVM warm (40 warm-ups)",
+            "value": 1377.99,
+            "range": "1337.67 .. 1410.35",
+            "unit": "ms",
+            "extra": "after 40 warm-up compilations"
+          },
+          {
+            "name": "parsing / compile / JS cold",
+            "value": 6853.73,
+            "range": "6823.11 .. 6974.11",
+            "unit": "ms",
+            "extra": "first compilation after loading the compiler"
+          },
+          {
+            "name": "parsing / compile / JS warm",
+            "value": 5744.18,
+            "range": "5503.48 .. 5876.07",
+            "unit": "ms"
+          },
+          {
+            "name": "parsing / run / JS",
+            "value": 114.19,
+            "range": "112.28 .. 120.88",
+            "unit": "ms",
+            "extra": "after 3 warm-up runs"
+          },
+          {
+            "name": "nofib / compile / JVM cold (process)",
+            "value": 5939.87,
+            "range": "5900.63 .. 6067.73",
+            "unit": "ms",
+            "extra": "fresh JVM, including startup"
+          },
+          {
+            "name": "nofib / compile / JVM cold",
+            "value": 5757.79,
+            "range": "5746.12 .. 5904.98",
+            "unit": "ms",
+            "extra": "first compilation in a fresh JVM"
+          },
+          {
+            "name": "nofib / compile / JVM warm",
+            "value": 1464.58,
+            "range": "1362.55 .. 1651.92",
+            "unit": "ms",
+            "extra": "after 3 warm-up compilations"
+          },
+          {
+            "name": "nofib / compile / JVM warm (40 warm-ups)",
+            "value": 1308.35,
+            "range": "1259.0 .. 1341.45",
+            "unit": "ms",
+            "extra": "after 40 warm-up compilations"
+          },
+          {
+            "name": "nofib / compile / JS cold",
+            "value": 6418.66,
+            "range": "6415.86 .. 6438.74",
+            "unit": "ms",
+            "extra": "first compilation after loading the compiler"
+          },
+          {
+            "name": "nofib / compile / JS warm",
+            "value": 5384.26,
+            "range": "5174.6 .. 5484.71",
+            "unit": "ms"
+          },
+          {
+            "name": "nofib / run / JS",
+            "value": 379.39,
+            "range": "376.92 .. 387.27",
+            "unit": "ms",
+            "extra": "after 3 warm-up runs"
+          },
+          {
+            "name": "worksheet / load / JVM",
+            "value": 2794.22,
+            "range": "2762.49 .. 2826.82",
+            "unit": "ms"
+          },
+          {
+            "name": "worksheet / load / JS",
+            "value": 1723.99,
+            "range": "1718.04 .. 1726.06",
+            "unit": "ms",
+            "extra": "loading the compiler and the session"
+          },
+          {
+            "name": "finger-tree-stress / compile / JVM warm (40 warm-ups)",
+            "value": 957.38,
+            "range": "912.69 .. 1073.72",
+            "unit": "ms",
+            "extra": "after 40 warm-up compilations"
+          },
+          {
+            "name": "ordinary / patterns / compile / JVM warm (40 warm-ups)",
+            "value": 221.78,
+            "range": "210.94 .. 230.02",
+            "unit": "ms",
+            "extra": "all recursive pattern modules"
+          },
+          {
+            "name": "ordinary / patterns / run / JS (4 to 256)",
+            "value": 103.68,
+            "range": "103.57 .. 103.69",
+            "unit": "us",
+            "extra": "geometric mean of per-workload times in microseconds"
+          },
+          {
+            "name": "compiled / patterns / compile / JVM warm (40 warm-ups)",
+            "value": 325.47,
+            "range": "315.51 .. 356.12",
+            "unit": "ms",
+            "extra": "all recursive pattern modules"
+          },
+          {
+            "name": "compiled / patterns / run / JS (4 to 256)",
+            "value": 38.07,
+            "range": "37.92 .. 38.19",
+            "unit": "us",
+            "extra": "geometric mean of per-workload times in microseconds"
+          },
+          {
+            "name": "compiled / patterns / run / JS (8192)",
+            "value": 10543.44,
+            "range": "10443.87 .. 10597.68",
             "unit": "us",
             "extra": "geometric mean of per-workload times in microseconds"
           }
