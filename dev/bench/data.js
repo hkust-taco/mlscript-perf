@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797681668508,
+  "lastUpdate": 1797681670699,
   "repoUrl": "https://github.com/hkust-taco/mlscript",
   "entries": {
     "Time": [
@@ -11710,6 +11710,181 @@ window.BENCHMARK_DATA = {
             "name": "finger-tree-stress / compile / JVM allocated (40 warm-ups)",
             "value": 827.92,
             "range": "822.28 .. 833.54",
+            "unit": "MB",
+            "extra": "bytes allocated after 40 warm-up compilations"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "lionel.parreaux@gmail.com",
+            "name": "Lionel Parreaux",
+            "username": "LPTK"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "169a663ed066dabb4510aaafca918abe83021526",
+          "message": "Bound tuple spread alternatives before expanding their combinations (#722)\n\nCo-authored-by: OpenAI Codex <codex@openai.com>\nCo-authored-by: Claude <noreply@anthropic.com>",
+          "timestamp": "2026-12-19T19:45:09+08:00",
+          "tree_id": "d0fec6acceb929c66e469c890740d87b47ec9e06",
+          "url": "https://github.com/hkust-taco/mlscript/commit/169a663ed066dabb4510aaafca918abe83021526"
+        },
+        "date": 1797681670254,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "parsing / compile / JVM cold peak RSS",
+            "value": 745.83,
+            "range": "741.33 .. 746.28",
+            "unit": "MB"
+          },
+          {
+            "name": "parsing / compile / JVM allocated",
+            "value": 2025.13,
+            "range": "2021.14 .. 2033.73",
+            "unit": "MB",
+            "extra": "bytes allocated after 3 warm-up compilations"
+          },
+          {
+            "name": "parsing / compile / JVM allocated (40 warm-ups)",
+            "value": 2018.55,
+            "range": "2016.99 .. 2019.97",
+            "unit": "MB",
+            "extra": "bytes allocated after 40 warm-up compilations"
+          },
+          {
+            "name": "parsing / compile / JVM warm peak RSS",
+            "value": 1604.96,
+            "range": "1501.77 .. 1708.16",
+            "unit": "MB"
+          },
+          {
+            "name": "parsing / compile / JVM retained heap",
+            "value": 123.38,
+            "range": "123.34 .. 123.42",
+            "unit": "MB",
+            "extra": "heap held by a compilation's context, after GC"
+          },
+          {
+            "name": "parsing / compile / JS peak RSS",
+            "value": 1212.77,
+            "range": "1166.59 .. 1213.69",
+            "unit": "MB"
+          },
+          {
+            "name": "parsing / compile / JS retained heap",
+            "value": 327.4,
+            "range": "327.4 .. 327.4",
+            "unit": "MB",
+            "extra": "heap held by a compilation's context, after GC"
+          },
+          {
+            "name": "parsing / run / peak RSS",
+            "value": 251.78,
+            "range": "251.69 .. 253.11",
+            "unit": "MB"
+          },
+          {
+            "name": "nofib / compile / JVM cold peak RSS",
+            "value": 757.78,
+            "range": "733.36 .. 761.47",
+            "unit": "MB"
+          },
+          {
+            "name": "nofib / compile / JVM allocated",
+            "value": 1881.36,
+            "range": "1877.33 .. 1889.48",
+            "unit": "MB",
+            "extra": "bytes allocated after 3 warm-up compilations"
+          },
+          {
+            "name": "nofib / compile / JVM allocated (40 warm-ups)",
+            "value": 1876.15,
+            "range": "1874.68 .. 1877.67",
+            "unit": "MB",
+            "extra": "bytes allocated after 40 warm-up compilations"
+          },
+          {
+            "name": "nofib / compile / JVM warm peak RSS",
+            "value": 1641.06,
+            "range": "1625.5 .. 1656.62",
+            "unit": "MB"
+          },
+          {
+            "name": "nofib / compile / JVM retained heap",
+            "value": 130.25,
+            "range": "130.21 .. 130.28",
+            "unit": "MB",
+            "extra": "heap held by a compilation's context, after GC"
+          },
+          {
+            "name": "nofib / compile / JS peak RSS",
+            "value": 1163.83,
+            "range": "1134.59 .. 1170.67",
+            "unit": "MB"
+          },
+          {
+            "name": "nofib / compile / JS retained heap",
+            "value": 339.27,
+            "range": "339.25 .. 339.28",
+            "unit": "MB",
+            "extra": "heap held by a compilation's context, after GC"
+          },
+          {
+            "name": "nofib / run / peak RSS",
+            "value": 216.75,
+            "range": "216.55 .. 216.92",
+            "unit": "MB"
+          },
+          {
+            "name": "worksheet / JVM retained heap",
+            "value": 33.2,
+            "range": "33.17 .. 33.24",
+            "unit": "MB",
+            "extra": "heap after GC, minus the heap before loading"
+          },
+          {
+            "name": "worksheet / JVM peak RSS",
+            "value": 381.14,
+            "range": "380.27 .. 385.61",
+            "unit": "MB"
+          },
+          {
+            "name": "worksheet / JS retained heap",
+            "value": 114.74,
+            "range": "114.7 .. 114.82",
+            "unit": "MB",
+            "extra": "compiler code and session, heap after GC"
+          },
+          {
+            "name": "worksheet / JS session heap",
+            "value": 95.12,
+            "range": "95.08 .. 95.2",
+            "unit": "MB",
+            "extra": "session only, excluding the compiler's code"
+          },
+          {
+            "name": "worksheet / JS retained RSS",
+            "value": 377.72,
+            "range": "375.75 .. 382.7",
+            "unit": "MB",
+            "extra": "RSS increase over an empty Node.js process"
+          },
+          {
+            "name": "worksheet / JS peak RSS",
+            "value": 427.64,
+            "range": "425.98 .. 435.52",
+            "unit": "MB"
+          },
+          {
+            "name": "finger-tree-stress / compile / JVM allocated (40 warm-ups)",
+            "value": 695.53,
+            "range": "694.07 .. 697.02",
             "unit": "MB",
             "extra": "bytes allocated after 40 warm-up compilations"
           }
