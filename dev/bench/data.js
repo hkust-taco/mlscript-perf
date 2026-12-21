@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797848539239,
+  "lastUpdate": 1797848541724,
   "repoUrl": "https://github.com/hkust-taco/mlscript",
   "entries": {
     "Time": [
@@ -16292,6 +16292,78 @@ window.BENCHMARK_DATA = {
             "value": 357941,
             "unit": "B",
             "extra": "sha256:f3d55cf2360b9f93fb3429c082bf809d7b43f3ba830f397b7b29f0f4f3b1fdc2"
+          },
+          {
+            "name": "typical / strings / JS output size",
+            "value": 241456,
+            "unit": "B",
+            "extra": "sha256:4aa4cb3a9292da78db2a3407e144e19d3aaabb86cdae0e834364dc283283ba46"
+          },
+          {
+            "name": "stress / strings / JS output size",
+            "value": 71846,
+            "unit": "B",
+            "extra": "sha256:0207f798bafa88a7ce5e91784f1f7c5319d24cd10b41f9d435262f85a26ecb8d"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "lionel.parreaux@gmail.com",
+            "name": "Lionel Parreaux",
+            "username": "LPTK"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "81ec8e24cb6c883fe92870e0305d464b28e3287b",
+          "message": "Benchmark nested pattern bindings on balanced invoices in performance CI (#736)\n\nCo-authored-by: OpenAI Codex <codex@openai.com>",
+          "timestamp": "2026-12-21T18:01:28+08:00",
+          "tree_id": "d3ee894d84f5935307a028e06c97a301819a0cef",
+          "url": "https://github.com/hkust-taco/mlscript/commit/81ec8e24cb6c883fe92870e0305d464b28e3287b"
+        },
+        "date": 1797848541044,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "parsing / JS output size",
+            "value": 625878,
+            "unit": "B",
+            "extra": "sha256:13a11b9709bf7bd77662c9d72ff10f09aca992b4b0f03f9a6790f2afcd7f1c68"
+          },
+          {
+            "name": "nofib / JS output size",
+            "value": 526929,
+            "unit": "B",
+            "extra": "sha256:261489cff28fa6d1db673e1fc5a433c2acfddfaa8dc7e746038e545e97855a1b"
+          },
+          {
+            "name": "finger-tree-stress / JS output size",
+            "value": 54507,
+            "unit": "B",
+            "extra": "sha256:70344d71488f6c642d165e05970c889758a8ef811b3169276d4101e461b7ccea"
+          },
+          {
+            "name": "recursive / patterns / JS output size",
+            "value": 41493,
+            "unit": "B",
+            "extra": "sha256:6806913f6d78348539254ade0ae1b322c03bc6f21e75a72a7e80987656b050c7 a4b6d015483448acf7b1c7e267f5729e086b572a:41493"
+          },
+          {
+            "name": "ordinary / patterns / JS output size",
+            "value": 194766,
+            "unit": "B",
+            "extra": "sha256:19e73106585e4a46ef24b35dadb56bd0cdf2bd9329f1e215c06d60b67930cef8 a4b6d015483448acf7b1c7e267f5729e086b572a:194766"
+          },
+          {
+            "name": "compiled / patterns / JS output size",
+            "value": 370064,
+            "unit": "B",
+            "extra": "sha256:01fca67ce1c54fc6409fe7ef51dfd35f5e01a6c82185570837adf73466e53c65 a4b6d015483448acf7b1c7e267f5729e086b572a:370064"
           },
           {
             "name": "typical / strings / JS output size",
