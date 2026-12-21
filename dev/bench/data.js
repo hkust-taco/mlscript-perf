@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797818871163,
+  "lastUpdate": 1797818872946,
   "repoUrl": "https://github.com/hkust-taco/mlscript",
   "entries": {
     "Time": [
@@ -13300,6 +13300,62 @@ window.BENCHMARK_DATA = {
             "range": "679.5 .. 681.25",
             "unit": "MB",
             "extra": "sha256:70344d71488f6c642d165e05970c889758a8ef811b3169276d4101e461b7ccea 8bc80ae9810b534022854ebf7a19d1d78ad48337:682.26 bytes allocated after 40 warm-up compilations"
+          }
+        ]
+      }
+    ],
+    "Size": [
+      {
+        "commit": {
+          "author": {
+            "email": "lionel.parreaux@gmail.com",
+            "name": "Lionel Parreaux",
+            "username": "LPTK"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "6e1f3567b6e497c1c6db9598286ccc985112d037",
+          "message": "Track JS output size and compare perf metrics on matching inputs (#730)\n\nCo-authored-by: Codex <codex@openai.com>\nCo-authored-by: Claude Fable 5.2 <noreply@anthropic.com>",
+          "timestamp": "2026-12-21T09:37:11+08:00",
+          "tree_id": "bd9f62c9863a9f8f22dfce5e77a51ada43cc253d",
+          "url": "https://github.com/hkust-taco/mlscript/commit/6e1f3567b6e497c1c6db9598286ccc985112d037"
+        },
+        "date": 1797818872607,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "parsing / JS output size",
+            "value": 626716,
+            "unit": "B",
+            "extra": "sha256:13a11b9709bf7bd77662c9d72ff10f09aca992b4b0f03f9a6790f2afcd7f1c68 8bc80ae9810b534022854ebf7a19d1d78ad48337:626716"
+          },
+          {
+            "name": "nofib / JS output size",
+            "value": 526929,
+            "unit": "B",
+            "extra": "sha256:261489cff28fa6d1db673e1fc5a433c2acfddfaa8dc7e746038e545e97855a1b 8bc80ae9810b534022854ebf7a19d1d78ad48337:526929"
+          },
+          {
+            "name": "finger-tree-stress / JS output size",
+            "value": 54507,
+            "unit": "B",
+            "extra": "sha256:70344d71488f6c642d165e05970c889758a8ef811b3169276d4101e461b7ccea 8bc80ae9810b534022854ebf7a19d1d78ad48337:54507"
+          },
+          {
+            "name": "ordinary / patterns / JS output size",
+            "value": 121409,
+            "unit": "B",
+            "extra": "sha256:c9ae1aaeb359fbd9c4a0c2083714be1baac79db7c117bbbfb9ace6f83c2f446e 8bc80ae9810b534022854ebf7a19d1d78ad48337:121409"
+          },
+          {
+            "name": "compiled / patterns / JS output size",
+            "value": 225309,
+            "unit": "B",
+            "extra": "sha256:e7e4c8c3c89a00a0ab4e5f8e323735d93671855c49db85c315b3edba9f84c1d9 8bc80ae9810b534022854ebf7a19d1d78ad48337:225309"
           }
         ]
       }
