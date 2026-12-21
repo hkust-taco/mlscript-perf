@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797837314017,
+  "lastUpdate": 1797837316096,
   "repoUrl": "https://github.com/hkust-taco/mlscript",
   "entries": {
     "Time": [
@@ -14184,6 +14184,66 @@ window.BENCHMARK_DATA = {
             "value": 358050,
             "unit": "B",
             "extra": "sha256:e499ad59d211b1c07bd7a28622becd958b275418f57d909db08a65ad4ae342f1 6e1f3567b6e497c1c6db9598286ccc985112d037:519735"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "lionel.parreaux@gmail.com",
+            "name": "Lionel Parreaux",
+            "username": "LPTK"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "705aafde88b8ea7135de2c1473d43f77c35bc893",
+          "message": "Type compiled matcher results, test pattern benchmarks and use >> for chains (#731)\n\nCo-authored-by: Codex <codex@openai.com>",
+          "timestamp": "2026-12-21T14:49:06+08:00",
+          "tree_id": "7d095f5f7a772bc78fe02f2a19d6d369579df660",
+          "url": "https://github.com/hkust-taco/mlscript/commit/705aafde88b8ea7135de2c1473d43f77c35bc893"
+        },
+        "date": 1797837315488,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "parsing / JS output size",
+            "value": 625878,
+            "unit": "B",
+            "extra": "sha256:13a11b9709bf7bd77662c9d72ff10f09aca992b4b0f03f9a6790f2afcd7f1c68"
+          },
+          {
+            "name": "nofib / JS output size",
+            "value": 526929,
+            "unit": "B",
+            "extra": "sha256:261489cff28fa6d1db673e1fc5a433c2acfddfaa8dc7e746038e545e97855a1b"
+          },
+          {
+            "name": "finger-tree-stress / JS output size",
+            "value": 54507,
+            "unit": "B",
+            "extra": "sha256:70344d71488f6c642d165e05970c889758a8ef811b3169276d4101e461b7ccea"
+          },
+          {
+            "name": "recursive / patterns / JS output size",
+            "value": 38343,
+            "unit": "B",
+            "extra": "sha256:ef94e67f098998e7dffec54ff3e4f128a5684da312a4e23f9b9b74f2d6f01b0f 93ba7bf6ae8a88c47ade8dffe400d74634742de9:38343"
+          },
+          {
+            "name": "ordinary / patterns / JS output size",
+            "value": 187989,
+            "unit": "B",
+            "extra": "sha256:1fcfaf32a4f3fa3705493a57e74f354d7a0563b46429a144dee018afb61a3424 93ba7bf6ae8a88c47ade8dffe400d74634742de9:187989"
+          },
+          {
+            "name": "compiled / patterns / JS output size",
+            "value": 357941,
+            "unit": "B",
+            "extra": "sha256:f3d55cf2360b9f93fb3429c082bf809d7b43f3ba830f397b7b29f0f4f3b1fdc2 93ba7bf6ae8a88c47ade8dffe400d74634742de9:358145"
           }
         ]
       }
