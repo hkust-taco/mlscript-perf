@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797829872821,
+  "lastUpdate": 1797829874892,
   "repoUrl": "https://github.com/hkust-taco/mlscript",
   "entries": {
     "Time": [
@@ -13740,6 +13740,66 @@ window.BENCHMARK_DATA = {
             "value": 225309,
             "unit": "B",
             "extra": "sha256:e7e4c8c3c89a00a0ab4e5f8e323735d93671855c49db85c315b3edba9f84c1d9 8bc80ae9810b534022854ebf7a19d1d78ad48337:225309"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "lionel.parreaux@gmail.com",
+            "name": "Lionel Parreaux",
+            "username": "LPTK"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "93ba7bf6ae8a88c47ade8dffe400d74634742de9",
+          "message": "Compile named patterns by default and reduce matcher allocations (#729)\n\nCo-authored-by: Codex <codex@openai.com>",
+          "timestamp": "2026-12-21T12:51:01+08:00",
+          "tree_id": "d94201c58a2d3bb89eedaba5c5a589f3ec9eb52d",
+          "url": "https://github.com/hkust-taco/mlscript/commit/93ba7bf6ae8a88c47ade8dffe400d74634742de9"
+        },
+        "date": 1797829874416,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "parsing / JS output size",
+            "value": 625878,
+            "unit": "B",
+            "extra": "sha256:13a11b9709bf7bd77662c9d72ff10f09aca992b4b0f03f9a6790f2afcd7f1c68"
+          },
+          {
+            "name": "nofib / JS output size",
+            "value": 526929,
+            "unit": "B",
+            "extra": "sha256:261489cff28fa6d1db673e1fc5a433c2acfddfaa8dc7e746038e545e97855a1b"
+          },
+          {
+            "name": "finger-tree-stress / JS output size",
+            "value": 54507,
+            "unit": "B",
+            "extra": "sha256:70344d71488f6c642d165e05970c889758a8ef811b3169276d4101e461b7ccea"
+          },
+          {
+            "name": "recursive / patterns / JS output size",
+            "value": 38028,
+            "unit": "B",
+            "extra": "sha256:8ff2dfa73d1fdd4fcb4694561103ab350f0b779da333673972c01de04e254007 6e1f3567b6e497c1c6db9598286ccc985112d037:38028"
+          },
+          {
+            "name": "ordinary / patterns / JS output size",
+            "value": 187698,
+            "unit": "B",
+            "extra": "sha256:f47ac0ce1f60f84434930cebb2ee214ee9d92bdf9a08400afa5b48f8ac86a77f"
+          },
+          {
+            "name": "compiled / patterns / JS output size",
+            "value": 358050,
+            "unit": "B",
+            "extra": "sha256:e499ad59d211b1c07bd7a28622becd958b275418f57d909db08a65ad4ae342f1 6e1f3567b6e497c1c6db9598286ccc985112d037:519735"
           }
         ]
       }
