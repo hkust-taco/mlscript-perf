@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797879888409,
+  "lastUpdate": 1797879890608,
   "repoUrl": "https://github.com/hkust-taco/mlscript",
   "entries": {
     "Time": [
@@ -17368,6 +17368,78 @@ window.BENCHMARK_DATA = {
           {
             "name": "stress / strings / JS output size",
             "value": 71846,
+            "unit": "B",
+            "extra": "sha256:0207f798bafa88a7ce5e91784f1f7c5319d24cd10b41f9d435262f85a26ecb8d"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "lionel.parreaux@gmail.com",
+            "name": "Lionel Parreaux",
+            "username": "LPTK"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "f1e3510303ed78efc0d31b4b3d2c8af5cf584789",
+          "message": "Reduce binding copies and boxed predicate results in compiled matchers (#737)\n\nCo-authored-by: OpenAI Codex <codex@openai.com>\nCo-authored-by: Claude <noreply@anthropic.com>",
+          "timestamp": "2026-12-22T02:22:53+08:00",
+          "tree_id": "c17053b8f91ef9e79bac671db075a599aa67e2a5",
+          "url": "https://github.com/hkust-taco/mlscript/commit/f1e3510303ed78efc0d31b4b3d2c8af5cf584789"
+        },
+        "date": 1797879890032,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "parsing / JS output size",
+            "value": 626453,
+            "unit": "B",
+            "extra": "sha256:13a11b9709bf7bd77662c9d72ff10f09aca992b4b0f03f9a6790f2afcd7f1c68"
+          },
+          {
+            "name": "nofib / JS output size",
+            "value": 526929,
+            "unit": "B",
+            "extra": "sha256:261489cff28fa6d1db673e1fc5a433c2acfddfaa8dc7e746038e545e97855a1b"
+          },
+          {
+            "name": "finger-tree-stress / JS output size",
+            "value": 54507,
+            "unit": "B",
+            "extra": "sha256:70344d71488f6c642d165e05970c889758a8ef811b3169276d4101e461b7ccea"
+          },
+          {
+            "name": "recursive / patterns / JS output size",
+            "value": 41493,
+            "unit": "B",
+            "extra": "sha256:beb7038de092dca59d68be5774be68b220edf55c1c812ce275334e8aa5b3e0b0"
+          },
+          {
+            "name": "ordinary / patterns / JS output size",
+            "value": 185673,
+            "unit": "B",
+            "extra": "sha256:d9dbd4c8001eab7c632c7b73092b93b45a2e71f5d118885032dd79746510a46c"
+          },
+          {
+            "name": "compiled / patterns / JS output size",
+            "value": 354197,
+            "unit": "B",
+            "extra": "sha256:74e388f79e477aa69f02bf14ebf4b119535e96191b5240b72ed9da7fdc768ce8"
+          },
+          {
+            "name": "typical / strings / JS output size",
+            "value": 239510,
+            "unit": "B",
+            "extra": "sha256:4aa4cb3a9292da78db2a3407e144e19d3aaabb86cdae0e834364dc283283ba46"
+          },
+          {
+            "name": "stress / strings / JS output size",
+            "value": 70698,
             "unit": "B",
             "extra": "sha256:0207f798bafa88a7ce5e91784f1f7c5319d24cd10b41f9d435262f85a26ecb8d"
           }
