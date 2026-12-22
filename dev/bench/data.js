@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797938975068,
+  "lastUpdate": 1797938977163,
   "repoUrl": "https://github.com/hkust-taco/mlscript",
   "entries": {
     "Time": [
@@ -17901,6 +17901,78 @@ window.BENCHMARK_DATA = {
           {
             "name": "stress / strings / JS output size",
             "value": 70698,
+            "unit": "B",
+            "extra": "sha256:0207f798bafa88a7ce5e91784f1f7c5319d24cd10b41f9d435262f85a26ecb8d"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "2239547+chengluyu@users.noreply.github.com",
+            "name": "Luyu Cheng",
+            "username": "chengluyu"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "5a14a3aa888cd474f26c712d18e7dc283f538bfe",
+          "message": "Optimized compilation of string patterns (#540)\n\nCo-authored-by: Claude Fable 5 <noreply@anthropic.com>\nCo-authored-by: Lionel Parreaux <lionel.parreaux@gmail.com>\nCo-authored-by: Codex <codex@openai.com>",
+          "timestamp": "2026-12-22T18:50:58+08:00",
+          "tree_id": "4d015d42257a22410906c70a6538e032eb86ef21",
+          "url": "https://github.com/hkust-taco/mlscript/commit/5a14a3aa888cd474f26c712d18e7dc283f538bfe"
+        },
+        "date": 1797938976611,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "parsing / JS output size",
+            "value": 667961,
+            "unit": "B",
+            "extra": "sha256:4b46f290708b49ea05bfe090ff1e57c65b004b14cb6c48ca97d4775ec196f2e9 f1e3510303ed78efc0d31b4b3d2c8af5cf584789:663749"
+          },
+          {
+            "name": "nofib / JS output size",
+            "value": 565354,
+            "unit": "B",
+            "extra": "sha256:08e547ccd818142e31a67886d3c8aa7fd044a7ab484e74d5e52bdf3fb507a7ec f1e3510303ed78efc0d31b4b3d2c8af5cf584789:565354"
+          },
+          {
+            "name": "finger-tree-stress / JS output size",
+            "value": 54507,
+            "unit": "B",
+            "extra": "sha256:f72818f86ccd0141997a5940e8de2febd22584a61e5a56edd724e45785e9c27d f1e3510303ed78efc0d31b4b3d2c8af5cf584789:54507"
+          },
+          {
+            "name": "recursive / patterns / JS output size",
+            "value": 41493,
+            "unit": "B",
+            "extra": "sha256:beb7038de092dca59d68be5774be68b220edf55c1c812ce275334e8aa5b3e0b0"
+          },
+          {
+            "name": "ordinary / patterns / JS output size",
+            "value": 184997,
+            "unit": "B",
+            "extra": "sha256:d9dbd4c8001eab7c632c7b73092b93b45a2e71f5d118885032dd79746510a46c"
+          },
+          {
+            "name": "compiled / patterns / JS output size",
+            "value": 353521,
+            "unit": "B",
+            "extra": "sha256:74e388f79e477aa69f02bf14ebf4b119535e96191b5240b72ed9da7fdc768ce8"
+          },
+          {
+            "name": "typical / strings / JS output size",
+            "value": 51467,
+            "unit": "B",
+            "extra": "sha256:4aa4cb3a9292da78db2a3407e144e19d3aaabb86cdae0e834364dc283283ba46"
+          },
+          {
+            "name": "stress / strings / JS output size",
+            "value": 32766,
             "unit": "B",
             "extra": "sha256:0207f798bafa88a7ce5e91784f1f7c5319d24cd10b41f9d435262f85a26ecb8d"
           }
