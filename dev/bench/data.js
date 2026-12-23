@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1798036650671,
+  "lastUpdate": 1798036652917,
   "repoUrl": "https://github.com/hkust-taco/mlscript",
   "entries": {
     "Time": [
@@ -19453,6 +19453,78 @@ window.BENCHMARK_DATA = {
           "url": "https://github.com/hkust-taco/mlscript/commit/f9527e6cfd46a2e46ce4fb941c06173df0bf0e6c"
         },
         "date": 1798024815475,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "parsing / JS output size",
+            "value": 667961,
+            "unit": "B",
+            "extra": "sha256:4b46f290708b49ea05bfe090ff1e57c65b004b14cb6c48ca97d4775ec196f2e9"
+          },
+          {
+            "name": "nofib / JS output size",
+            "value": 565354,
+            "unit": "B",
+            "extra": "sha256:08e547ccd818142e31a67886d3c8aa7fd044a7ab484e74d5e52bdf3fb507a7ec"
+          },
+          {
+            "name": "finger-tree-stress / JS output size",
+            "value": 54507,
+            "unit": "B",
+            "extra": "sha256:f72818f86ccd0141997a5940e8de2febd22584a61e5a56edd724e45785e9c27d"
+          },
+          {
+            "name": "recursive / patterns / JS output size",
+            "value": 41493,
+            "unit": "B",
+            "extra": "sha256:beb7038de092dca59d68be5774be68b220edf55c1c812ce275334e8aa5b3e0b0"
+          },
+          {
+            "name": "ordinary / patterns / JS output size",
+            "value": 184997,
+            "unit": "B",
+            "extra": "sha256:d9dbd4c8001eab7c632c7b73092b93b45a2e71f5d118885032dd79746510a46c"
+          },
+          {
+            "name": "compiled / patterns / JS output size",
+            "value": 338388,
+            "unit": "B",
+            "extra": "sha256:74e388f79e477aa69f02bf14ebf4b119535e96191b5240b72ed9da7fdc768ce8"
+          },
+          {
+            "name": "typical / strings / JS output size",
+            "value": 51467,
+            "unit": "B",
+            "extra": "sha256:4aa4cb3a9292da78db2a3407e144e19d3aaabb86cdae0e834364dc283283ba46"
+          },
+          {
+            "name": "stress / strings / JS output size",
+            "value": 32766,
+            "unit": "B",
+            "extra": "sha256:0207f798bafa88a7ce5e91784f1f7c5319d24cd10b41f9d435262f85a26ecb8d"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "lionel.parreaux@gmail.com",
+            "name": "Lionel Parreaux",
+            "username": "LPTK"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "9a342140e264b89884d191972a1771e9e6cb6859",
+          "message": "Separate reusable resolver graphs from temporary compilation state (#718)\n\nCo-authored-by: OpenAI Codex <codex@openai.com>",
+          "timestamp": "2026-12-23T22:14:48+08:00",
+          "tree_id": "3ea14d8adcb748a07c712babfd33e7e4a6196fa9",
+          "url": "https://github.com/hkust-taco/mlscript/commit/9a342140e264b89884d191972a1771e9e6cb6859"
+        },
+        "date": 1798036652262,
         "tool": "customSmallerIsBetter",
         "benches": [
           {
