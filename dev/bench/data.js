@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1798042978636,
+  "lastUpdate": 1798042980890,
   "repoUrl": "https://github.com/hkust-taco/mlscript",
   "entries": {
     "Time": [
@@ -19986,6 +19986,78 @@ window.BENCHMARK_DATA = {
           "url": "https://github.com/hkust-taco/mlscript/commit/9a342140e264b89884d191972a1771e9e6cb6859"
         },
         "date": 1798036652262,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "parsing / JS output size",
+            "value": 667961,
+            "unit": "B",
+            "extra": "sha256:4b46f290708b49ea05bfe090ff1e57c65b004b14cb6c48ca97d4775ec196f2e9"
+          },
+          {
+            "name": "nofib / JS output size",
+            "value": 565354,
+            "unit": "B",
+            "extra": "sha256:08e547ccd818142e31a67886d3c8aa7fd044a7ab484e74d5e52bdf3fb507a7ec"
+          },
+          {
+            "name": "finger-tree-stress / JS output size",
+            "value": 54507,
+            "unit": "B",
+            "extra": "sha256:f72818f86ccd0141997a5940e8de2febd22584a61e5a56edd724e45785e9c27d"
+          },
+          {
+            "name": "recursive / patterns / JS output size",
+            "value": 41493,
+            "unit": "B",
+            "extra": "sha256:beb7038de092dca59d68be5774be68b220edf55c1c812ce275334e8aa5b3e0b0"
+          },
+          {
+            "name": "ordinary / patterns / JS output size",
+            "value": 184997,
+            "unit": "B",
+            "extra": "sha256:d9dbd4c8001eab7c632c7b73092b93b45a2e71f5d118885032dd79746510a46c"
+          },
+          {
+            "name": "compiled / patterns / JS output size",
+            "value": 338388,
+            "unit": "B",
+            "extra": "sha256:74e388f79e477aa69f02bf14ebf4b119535e96191b5240b72ed9da7fdc768ce8"
+          },
+          {
+            "name": "typical / strings / JS output size",
+            "value": 51467,
+            "unit": "B",
+            "extra": "sha256:4aa4cb3a9292da78db2a3407e144e19d3aaabb86cdae0e834364dc283283ba46"
+          },
+          {
+            "name": "stress / strings / JS output size",
+            "value": 32766,
+            "unit": "B",
+            "extra": "sha256:0207f798bafa88a7ce5e91784f1f7c5319d24cd10b41f9d435262f85a26ecb8d"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "codex@openai.com",
+            "name": "Codex",
+            "username": "codex"
+          },
+          "committer": {
+            "email": "codex@openai.com",
+            "name": "Codex",
+            "username": "codex"
+          },
+          "distinct": true,
+          "id": "4ab60ce3f40de00ead7ae74de5af7b8bbfc48b0b",
+          "message": "Reject noOpt: false without changing the active optimizer",
+          "timestamp": "2026-12-23T23:54:48+08:00",
+          "tree_id": "220e8cb9ce6d89f46f852cd9db2dd409d56ae4ba",
+          "url": "https://github.com/hkust-taco/mlscript/commit/4ab60ce3f40de00ead7ae74de5af7b8bbfc48b0b"
+        },
+        "date": 1798042980373,
         "tool": "customSmallerIsBetter",
         "benches": [
           {
