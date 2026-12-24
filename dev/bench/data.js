@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1798138796758,
+  "lastUpdate": 1798142126100,
   "repoUrl": "https://github.com/hkust-taco/mlscript",
   "entries": {
     "Time": [
@@ -10451,6 +10451,268 @@ window.BENCHMARK_DATA = {
             "name": "stress / strings / run / JS (lookahead)",
             "value": 0.477,
             "range": "0.475 .. 0.478",
+            "unit": "us",
+            "extra": "sha256:a19b4020acd0efd1dfe3cb11b4fe38ec528aaa68d396caa71ad669047afe2909 geometric mean of per-case times in microseconds"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "lionel.parreaux@gmail.com",
+            "name": "Lionel Parreaux",
+            "username": "LPTK"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "30528d53979163b13cb66792e87b41f766874be6",
+          "message": "Expand standard JavaScript declarations in the base Prelude (#675)\n\nCo-authored-by: OpenAI Codex <codex@openai.com>",
+          "timestamp": "2026-12-25T01:03:51+08:00",
+          "tree_id": "a6df62e49162b6ed961d952499b2f96c6fe03cd9",
+          "url": "https://github.com/hkust-taco/mlscript/commit/30528d53979163b13cb66792e87b41f766874be6"
+        },
+        "date": 1798142125659,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "parsing / compile / JVM cold (process)",
+            "value": 6317.09,
+            "range": "6277.29 .. 6341.02",
+            "unit": "ms",
+            "extra": "sha256:4b46f290708b49ea05bfe090ff1e57c65b004b14cb6c48ca97d4775ec196f2e9 fresh JVM, including startup"
+          },
+          {
+            "name": "parsing / compile / JVM cold",
+            "value": 6164.59,
+            "range": "6116.67 .. 6183.2",
+            "unit": "ms",
+            "extra": "sha256:4b46f290708b49ea05bfe090ff1e57c65b004b14cb6c48ca97d4775ec196f2e9 first compilation in a fresh JVM"
+          },
+          {
+            "name": "parsing / compile / JVM warm",
+            "value": 1548.15,
+            "range": "1429.98 .. 1765.32",
+            "unit": "ms",
+            "extra": "sha256:4b46f290708b49ea05bfe090ff1e57c65b004b14cb6c48ca97d4775ec196f2e9 after 3 warm-up compilations"
+          },
+          {
+            "name": "parsing / compile / JVM warm (40 warm-ups)",
+            "value": 1335.42,
+            "range": "1308.63 .. 1406.87",
+            "unit": "ms",
+            "extra": "sha256:4b46f290708b49ea05bfe090ff1e57c65b004b14cb6c48ca97d4775ec196f2e9 after 40 warm-up compilations"
+          },
+          {
+            "name": "parsing / compile / JS cold",
+            "value": 6927.83,
+            "range": "6857.37 .. 6929.96",
+            "unit": "ms",
+            "extra": "sha256:435e39c5fff9c8a31b5424eaf8788d9e82a2c1f4dc5e64ce5b26b6814978cc63 first compilation after loading the compiler"
+          },
+          {
+            "name": "parsing / compile / JS warm",
+            "value": 5632.99,
+            "range": "5587.39 .. 5864.33",
+            "unit": "ms",
+            "extra": "sha256:435e39c5fff9c8a31b5424eaf8788d9e82a2c1f4dc5e64ce5b26b6814978cc63"
+          },
+          {
+            "name": "parsing / run / JS",
+            "value": 112.16,
+            "range": "109.83 .. 119.58",
+            "unit": "ms",
+            "extra": "sha256:435e39c5fff9c8a31b5424eaf8788d9e82a2c1f4dc5e64ce5b26b6814978cc63 after 3 warm-up runs"
+          },
+          {
+            "name": "nofib / compile / JVM cold (process)",
+            "value": 5987.32,
+            "range": "5940.87 .. 6043.29",
+            "unit": "ms",
+            "extra": "sha256:08e547ccd818142e31a67886d3c8aa7fd044a7ab484e74d5e52bdf3fb507a7ec fresh JVM, including startup"
+          },
+          {
+            "name": "nofib / compile / JVM cold",
+            "value": 5839.33,
+            "range": "5794.09 .. 5859.34",
+            "unit": "ms",
+            "extra": "sha256:08e547ccd818142e31a67886d3c8aa7fd044a7ab484e74d5e52bdf3fb507a7ec first compilation in a fresh JVM"
+          },
+          {
+            "name": "nofib / compile / JVM warm",
+            "value": 1441.7,
+            "range": "1340.28 .. 1656.65",
+            "unit": "ms",
+            "extra": "sha256:08e547ccd818142e31a67886d3c8aa7fd044a7ab484e74d5e52bdf3fb507a7ec after 3 warm-up compilations"
+          },
+          {
+            "name": "nofib / compile / JVM warm (40 warm-ups)",
+            "value": 1277.04,
+            "range": "1237.14 .. 1328.64",
+            "unit": "ms",
+            "extra": "sha256:08e547ccd818142e31a67886d3c8aa7fd044a7ab484e74d5e52bdf3fb507a7ec after 40 warm-up compilations"
+          },
+          {
+            "name": "nofib / compile / JS cold",
+            "value": 6469.12,
+            "range": "6441.24 .. 6474.51",
+            "unit": "ms",
+            "extra": "sha256:8a1c6a4596aa57a3041dc597c95df337d800992f84f5428ac32dfd65ea484c8b first compilation after loading the compiler"
+          },
+          {
+            "name": "nofib / compile / JS warm",
+            "value": 5408.04,
+            "range": "5178.21 .. 5511.38",
+            "unit": "ms",
+            "extra": "sha256:8a1c6a4596aa57a3041dc597c95df337d800992f84f5428ac32dfd65ea484c8b"
+          },
+          {
+            "name": "nofib / run / JS",
+            "value": 378.54,
+            "range": "376.97 .. 383.21",
+            "unit": "ms",
+            "extra": "sha256:8a1c6a4596aa57a3041dc597c95df337d800992f84f5428ac32dfd65ea484c8b after 3 warm-up runs"
+          },
+          {
+            "name": "worksheet / load / JVM",
+            "value": 3038.44,
+            "range": "3032.35 .. 3108.55",
+            "unit": "ms",
+            "extra": "sha256:67dcb5cf0678994160572bafd81584e35d51806c68e7c4005df07223a0277502"
+          },
+          {
+            "name": "worksheet / load / JS",
+            "value": 2078.3,
+            "range": "2075.05 .. 2083.06",
+            "unit": "ms",
+            "extra": "sha256:01f43b3791ff7570f6efe9730e4c908f04e12eb5cbf165ddad85ec112d3e1722 loading the compiler and the session"
+          },
+          {
+            "name": "finger-tree-stress / compile / JVM warm (40 warm-ups)",
+            "value": 744.08,
+            "range": "699.39 .. 794.69",
+            "unit": "ms",
+            "extra": "sha256:f72818f86ccd0141997a5940e8de2febd22584a61e5a56edd724e45785e9c27d after 40 warm-up compilations"
+          },
+          {
+            "name": "recursive / patterns / compile / JVM warm (40 warm-ups)",
+            "value": 278.87,
+            "range": "268.65 .. 303.97",
+            "unit": "ms",
+            "extra": "sha256:d5414f833494dcdf79a2298da40cda7f6a6cf69576f7f9938cda8758699b7980 all recursive pattern modules"
+          },
+          {
+            "name": "recursive / patterns / run / JS (4 to 256)",
+            "value": 2.472,
+            "range": "2.459 .. 2.472",
+            "unit": "us",
+            "extra": "sha256:e2665afb1aeefff07bbb5a4dc10bb1fe5ad27dab24dbbf9d47267b17b9976ae6 geometric mean of per-workload times in microseconds"
+          },
+          {
+            "name": "recursive / patterns / run / JS (8192)",
+            "value": 588.276,
+            "range": "588.098 .. 588.851",
+            "unit": "us",
+            "extra": "sha256:efdc624131a35c38e2b812e52e525ed09cbd4c128ed3cb96d941b1a34eea81d6 geometric mean of per-workload times in microseconds"
+          },
+          {
+            "name": "ordinary / patterns / compile / JVM warm (40 warm-ups)",
+            "value": 575.14,
+            "range": "562.82 .. 605.32",
+            "unit": "ms",
+            "extra": "sha256:1b799bb72781acb387ddfe128424c42e780eb0ab1d4014a3180fb7bf0ff32154 all recursive pattern modules"
+          },
+          {
+            "name": "ordinary / patterns / run / JS (4 to 256)",
+            "value": 18.36,
+            "range": "18.278 .. 18.445",
+            "unit": "us",
+            "extra": "sha256:b03dcec4abfb04690fc8e39a4be6ab316043761f566359f63c39f195cf217bd4 geometric mean of per-workload times in microseconds"
+          },
+          {
+            "name": "compiled / patterns / compile / JVM warm (40 warm-ups)",
+            "value": 1003.16,
+            "range": "983.69 .. 1017.25",
+            "unit": "ms",
+            "extra": "sha256:97315ab8a46db674a73be5dd4dcd3045eefce686330c5971f3f7802c1422d673 all recursive pattern modules"
+          },
+          {
+            "name": "compiled / patterns / run / JS (4 to 256)",
+            "value": 4.54,
+            "range": "4.519 .. 4.572",
+            "unit": "us",
+            "extra": "sha256:63b7cb8efdf07139aa39a2faae62c07e3331dcbf6420306cba4c2c658554cf46 geometric mean of per-workload times in microseconds"
+          },
+          {
+            "name": "compiled / patterns / run / JS (8192)",
+            "value": 1109.096,
+            "range": "1108.626 .. 1111.182",
+            "unit": "us",
+            "extra": "sha256:2a6f00d3477354d8467fcd8648c542d8de6303111987b07926ddd3ff54883c8f geometric mean of per-workload times in microseconds"
+          },
+          {
+            "name": "typical / strings / compile / JVM warm (40 warm-ups)",
+            "value": 192.21,
+            "range": "179.97 .. 206.4",
+            "unit": "ms",
+            "extra": "sha256:4aa4cb3a9292da78db2a3407e144e19d3aaabb86cdae0e834364dc283283ba46 after 40 warm-up compilations"
+          },
+          {
+            "name": "typical / strings / run / JS (recognition)",
+            "value": 0.096,
+            "range": "0.096 .. 0.097",
+            "unit": "us",
+            "extra": "sha256:5fe4478ad7d44bf14350bcdabda4ff13b7c75466cd9bea17cf3f1f65b1cba42f geometric mean of per-case times in microseconds"
+          },
+          {
+            "name": "typical / strings / run / JS (values)",
+            "value": 0.471,
+            "range": "0.469 .. 0.479",
+            "unit": "us",
+            "extra": "sha256:5fe4478ad7d44bf14350bcdabda4ff13b7c75466cd9bea17cf3f1f65b1cba42f geometric mean of per-case times in microseconds"
+          },
+          {
+            "name": "typical / strings / run / JS (prefix)",
+            "value": 0.278,
+            "range": "0.274 .. 0.284",
+            "unit": "us",
+            "extra": "sha256:5fe4478ad7d44bf14350bcdabda4ff13b7c75466cd9bea17cf3f1f65b1cba42f geometric mean of per-case times in microseconds"
+          },
+          {
+            "name": "stress / strings / compile / JVM warm (40 warm-ups)",
+            "value": 195.35,
+            "range": "178.9 .. 202.47",
+            "unit": "ms",
+            "extra": "sha256:0207f798bafa88a7ce5e91784f1f7c5319d24cd10b41f9d435262f85a26ecb8d after 40 warm-up compilations"
+          },
+          {
+            "name": "stress / strings / run / JS (ambiguous rejection)",
+            "value": 0.065,
+            "range": "0.065 .. 0.066",
+            "unit": "us",
+            "extra": "sha256:a19b4020acd0efd1dfe3cb11b4fe38ec528aaa68d396caa71ad669047afe2909 geometric mean of per-case times in microseconds"
+          },
+          {
+            "name": "stress / strings / run / JS (long remainder)",
+            "value": 0.138,
+            "range": "0.138 .. 0.139",
+            "unit": "us",
+            "extra": "sha256:a19b4020acd0efd1dfe3cb11b4fe38ec528aaa68d396caa71ad669047afe2909 geometric mean of per-case times in microseconds"
+          },
+          {
+            "name": "stress / strings / run / JS (recursive values)",
+            "value": 2.503,
+            "range": "2.478 .. 2.553",
+            "unit": "us",
+            "extra": "sha256:a19b4020acd0efd1dfe3cb11b4fe38ec528aaa68d396caa71ad669047afe2909 geometric mean of per-case times in microseconds"
+          },
+          {
+            "name": "stress / strings / run / JS (lookahead)",
+            "value": 0.481,
+            "range": "0.476 .. 0.5",
             "unit": "us",
             "extra": "sha256:a19b4020acd0efd1dfe3cb11b4fe38ec528aaa68d396caa71ad669047afe2909 geometric mean of per-case times in microseconds"
           }
