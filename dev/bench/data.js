@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1798260518874,
+  "lastUpdate": 1798260521343,
   "repoUrl": "https://github.com/hkust-taco/mlscript",
   "entries": {
     "Time": [
@@ -22664,6 +22664,78 @@ window.BENCHMARK_DATA = {
             "value": 565354,
             "unit": "B",
             "extra": "sha256:08e547ccd818142e31a67886d3c8aa7fd044a7ab484e74d5e52bdf3fb507a7ec"
+          },
+          {
+            "name": "finger-tree-stress / JS output size",
+            "value": 54507,
+            "unit": "B",
+            "extra": "sha256:f72818f86ccd0141997a5940e8de2febd22584a61e5a56edd724e45785e9c27d"
+          },
+          {
+            "name": "recursive / patterns / JS output size",
+            "value": 57989,
+            "unit": "B",
+            "extra": "sha256:d5414f833494dcdf79a2298da40cda7f6a6cf69576f7f9938cda8758699b7980"
+          },
+          {
+            "name": "ordinary / patterns / JS output size",
+            "value": 291012,
+            "unit": "B",
+            "extra": "sha256:1b799bb72781acb387ddfe128424c42e780eb0ab1d4014a3180fb7bf0ff32154"
+          },
+          {
+            "name": "compiled / patterns / JS output size",
+            "value": 574752,
+            "unit": "B",
+            "extra": "sha256:97315ab8a46db674a73be5dd4dcd3045eefce686330c5971f3f7802c1422d673"
+          },
+          {
+            "name": "typical / strings / JS output size",
+            "value": 51467,
+            "unit": "B",
+            "extra": "sha256:4aa4cb3a9292da78db2a3407e144e19d3aaabb86cdae0e834364dc283283ba46"
+          },
+          {
+            "name": "stress / strings / JS output size",
+            "value": 32766,
+            "unit": "B",
+            "extra": "sha256:0207f798bafa88a7ce5e91784f1f7c5319d24cd10b41f9d435262f85a26ecb8d"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "codex@openai.com",
+            "name": "Codex",
+            "username": "codex"
+          },
+          "committer": {
+            "email": "codex@openai.com",
+            "name": "Codex",
+            "username": "codex"
+          },
+          "distinct": true,
+          "id": "5eea7e90bcfc0c8feb9740e8a6af0cfe37a10340",
+          "message": "Verify complete CI reports against samples, input fingerprints and output modules",
+          "timestamp": "2026-12-26T11:58:26+08:00",
+          "tree_id": "9a6f5682e4a242341020ddacd1cde3102488e067",
+          "url": "https://github.com/hkust-taco/mlscript/commit/5eea7e90bcfc0c8feb9740e8a6af0cfe37a10340"
+        },
+        "date": 1798260520732,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "parsing / JS output size",
+            "value": 667961,
+            "unit": "B",
+            "extra": "sha256:4b46f290708b49ea05bfe090ff1e57c65b004b14cb6c48ca97d4775ec196f2e9"
+          },
+          {
+            "name": "nofib / JS output size",
+            "value": 565654,
+            "unit": "B",
+            "extra": "sha256:12078f5c4d77550e7994f5f601cd14e89e33e5251c758aa3c750da64100191a5 30528d53979163b13cb66792e87b41f766874be6:565654"
           },
           {
             "name": "finger-tree-stress / JS output size",
