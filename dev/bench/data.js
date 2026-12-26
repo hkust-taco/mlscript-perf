@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1798260516275,
+  "lastUpdate": 1798260518874,
   "repoUrl": "https://github.com/hkust-taco/mlscript",
   "entries": {
     "Time": [
@@ -21245,6 +21245,205 @@ window.BENCHMARK_DATA = {
             "range": "224.19 .. 225.79",
             "unit": "MB",
             "extra": "sha256:0207f798bafa88a7ce5e91784f1f7c5319d24cd10b41f9d435262f85a26ecb8d bytes allocated after 40 warm-up compilations"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "codex@openai.com",
+            "name": "Codex",
+            "username": "codex"
+          },
+          "committer": {
+            "email": "codex@openai.com",
+            "name": "Codex",
+            "username": "codex"
+          },
+          "distinct": true,
+          "id": "5eea7e90bcfc0c8feb9740e8a6af0cfe37a10340",
+          "message": "Verify complete CI reports against samples, input fingerprints and output modules",
+          "timestamp": "2026-12-26T11:58:26+08:00",
+          "tree_id": "9a6f5682e4a242341020ddacd1cde3102488e067",
+          "url": "https://github.com/hkust-taco/mlscript/commit/5eea7e90bcfc0c8feb9740e8a6af0cfe37a10340"
+        },
+        "date": 1798260518283,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "parsing / compile / JVM cold peak RSS",
+            "value": 718,
+            "range": "702.03 .. 748.84",
+            "unit": "MB",
+            "extra": "sha256:60d07835e20d9ab7124c27d3a6a3654b7fed5100ad9a297663017ba0aefdf42b 30528d53979163b13cb66792e87b41f766874be6:725.84"
+          },
+          {
+            "name": "parsing / compile / JVM allocated",
+            "value": 2098.33,
+            "range": "2093.74 .. 2106.72",
+            "unit": "MB",
+            "extra": "sha256:f174766247bec942cc4be364940d2e13cff95cdc10ad11fcf02cef97221a44ac 30528d53979163b13cb66792e87b41f766874be6:2101.76 bytes allocated after 3 warm-up compilations"
+          },
+          {
+            "name": "parsing / compile / JVM allocated (40 warm-ups)",
+            "value": 2092.17,
+            "range": "2090.53 .. 2093.79",
+            "unit": "MB",
+            "extra": "sha256:f174766247bec942cc4be364940d2e13cff95cdc10ad11fcf02cef97221a44ac 30528d53979163b13cb66792e87b41f766874be6:2093.72 bytes allocated after 40 warm-up compilations"
+          },
+          {
+            "name": "parsing / compile / JVM warm peak RSS",
+            "value": 1687.87,
+            "range": "1681.66 .. 1694.08",
+            "unit": "MB",
+            "extra": "sha256:f174766247bec942cc4be364940d2e13cff95cdc10ad11fcf02cef97221a44ac 30528d53979163b13cb66792e87b41f766874be6:1718.75"
+          },
+          {
+            "name": "parsing / compile / JVM retained heap",
+            "value": 95.92,
+            "range": "95.9 .. 95.93",
+            "unit": "MB",
+            "extra": "sha256:1fa330315dfa99a6f42fb9f36e98cf690676fb81c5d82688882341bb2e0bcbcb 30528d53979163b13cb66792e87b41f766874be6:95.81 heap held by a compilation's context, after GC"
+          },
+          {
+            "name": "parsing / compile / JS peak RSS",
+            "value": 1095,
+            "range": "1050.5 .. 1154.75",
+            "unit": "MB",
+            "extra": "sha256:490bbf24cea38fb8a2249b0256302a704b5fdeea3258c3d9fcddc9fb39d84409 30528d53979163b13cb66792e87b41f766874be6:1082.55"
+          },
+          {
+            "name": "parsing / compile / JS retained heap",
+            "value": 264.39,
+            "range": "264.39 .. 264.39",
+            "unit": "MB",
+            "extra": "sha256:c3f22a031e45b31f5321678e9632fe4a03f9da706fb8ced8100455bfb2a0cb28 30528d53979163b13cb66792e87b41f766874be6:264.38 heap held by a compilation's context, after GC"
+          },
+          {
+            "name": "parsing / run / peak RSS",
+            "value": 252.38,
+            "range": "251.56 .. 253.09",
+            "unit": "MB",
+            "extra": "sha256:cc5de7878a7038c8693dd73c80bb86c2dc157cac87af7ff11a42aed83c539d9f 30528d53979163b13cb66792e87b41f766874be6:252.55"
+          },
+          {
+            "name": "nofib / compile / JVM cold peak RSS",
+            "value": 685.66,
+            "range": "655.53 .. 717.47",
+            "unit": "MB",
+            "extra": "sha256:91505be33e269d41c64ebb507f2e8bb44a77b66bc522268666ee3bb34bc090a0 30528d53979163b13cb66792e87b41f766874be6:680.88"
+          },
+          {
+            "name": "nofib / compile / JVM allocated",
+            "value": 1942.26,
+            "range": "1929.24 .. 1954.77",
+            "unit": "MB",
+            "extra": "sha256:6e129937fa93da76b3ce4f8139e342f90b1da8cdb12e8b74f16a214e11e7c428 30528d53979163b13cb66792e87b41f766874be6:1945.73 bytes allocated after 3 warm-up compilations"
+          },
+          {
+            "name": "nofib / compile / JVM allocated (40 warm-ups)",
+            "value": 1933.85,
+            "range": "1925.3 .. 1942.37",
+            "unit": "MB",
+            "extra": "sha256:6e129937fa93da76b3ce4f8139e342f90b1da8cdb12e8b74f16a214e11e7c428 30528d53979163b13cb66792e87b41f766874be6:1937.95 bytes allocated after 40 warm-up compilations"
+          },
+          {
+            "name": "nofib / compile / JVM warm peak RSS",
+            "value": 1619.78,
+            "range": "1572.47 .. 1667.09",
+            "unit": "MB",
+            "extra": "sha256:6e129937fa93da76b3ce4f8139e342f90b1da8cdb12e8b74f16a214e11e7c428 30528d53979163b13cb66792e87b41f766874be6:1561.11"
+          },
+          {
+            "name": "nofib / compile / JVM retained heap",
+            "value": 103.61,
+            "range": "103.56 .. 103.66",
+            "unit": "MB",
+            "extra": "sha256:be93f9615bf8cbb1318e5ea32c29803189828fbdf90b61af149c33bf3c5f7f5a 30528d53979163b13cb66792e87b41f766874be6:103.77 heap held by a compilation's context, after GC"
+          },
+          {
+            "name": "nofib / compile / JS peak RSS",
+            "value": 1070.95,
+            "range": "1070.84 .. 1133.69",
+            "unit": "MB",
+            "extra": "sha256:8bbee3bd27a0af0131581fb33d7f3581f2563519e5bd38d38fa109f9532c4b28 30528d53979163b13cb66792e87b41f766874be6:1082.33"
+          },
+          {
+            "name": "nofib / compile / JS retained heap",
+            "value": 281.37,
+            "range": "281.37 .. 281.37",
+            "unit": "MB",
+            "extra": "sha256:85782a2b0e96cf855fb26d01d1792a854625f9a3dd3fa677048cab3c95f9369e 30528d53979163b13cb66792e87b41f766874be6:281.37 heap held by a compilation's context, after GC"
+          },
+          {
+            "name": "nofib / run / peak RSS",
+            "value": 312.64,
+            "range": "312.16 .. 312.84",
+            "unit": "MB",
+            "extra": "sha256:0c4cae1461d01cb82c7357e7b9dba457ca0dad872de8c3f7f7e3695ed5dca8ca 30528d53979163b13cb66792e87b41f766874be6:312.55"
+          },
+          {
+            "name": "worksheet / JVM retained heap",
+            "value": 28.92,
+            "range": "28.91 .. 29.0",
+            "unit": "MB",
+            "extra": "sha256:82a9978ce33f892176fcfd16edc81ec91a9e351cefede38612edc6b0034939d5 30528d53979163b13cb66792e87b41f766874be6:28.96 heap after GC, minus the heap before loading"
+          },
+          {
+            "name": "worksheet / JVM peak RSS",
+            "value": 454.19,
+            "range": "449.17 .. 458.2",
+            "unit": "MB",
+            "extra": "sha256:82a9978ce33f892176fcfd16edc81ec91a9e351cefede38612edc6b0034939d5 30528d53979163b13cb66792e87b41f766874be6:444.88"
+          },
+          {
+            "name": "worksheet / JS retained heap",
+            "value": 108.02,
+            "range": "108.01 .. 108.05",
+            "unit": "MB",
+            "extra": "sha256:8647ae04d02db6745cea388e00e6635c010f9a74cca15693d21f9f7eba455032 30528d53979163b13cb66792e87b41f766874be6:108.03 compiler code and session, heap after GC"
+          },
+          {
+            "name": "worksheet / JS session heap",
+            "value": 87.51,
+            "range": "87.51 .. 87.54",
+            "unit": "MB",
+            "extra": "sha256:8647ae04d02db6745cea388e00e6635c010f9a74cca15693d21f9f7eba455032 30528d53979163b13cb66792e87b41f766874be6:87.53 session only, excluding the compiler's code"
+          },
+          {
+            "name": "worksheet / JS retained RSS",
+            "value": 393.66,
+            "range": "391.98 .. 394.94",
+            "unit": "MB",
+            "extra": "sha256:8647ae04d02db6745cea388e00e6635c010f9a74cca15693d21f9f7eba455032 30528d53979163b13cb66792e87b41f766874be6:393.66 RSS increase over an empty Node.js process"
+          },
+          {
+            "name": "worksheet / JS peak RSS",
+            "value": 445.28,
+            "range": "443.41 .. 445.98",
+            "unit": "MB",
+            "extra": "sha256:8647ae04d02db6745cea388e00e6635c010f9a74cca15693d21f9f7eba455032 30528d53979163b13cb66792e87b41f766874be6:444.59"
+          },
+          {
+            "name": "finger-tree-stress / compile / JVM allocated (40 warm-ups)",
+            "value": 709.51,
+            "range": "708.89 .. 710.12",
+            "unit": "MB",
+            "extra": "sha256:03dd00d49e617056bf337d76e9237b84eb69f6d4a7aa846a866c498a6b2836ce 30528d53979163b13cb66792e87b41f766874be6:712.0 bytes allocated after 40 warm-up compilations"
+          },
+          {
+            "name": "typical / strings / compile / JVM allocated (40 warm-ups)",
+            "value": 238.22,
+            "range": "237.79 .. 238.66",
+            "unit": "MB",
+            "extra": "sha256:fd871c89339498f9ebcb9da95c2353e8e971391942952716de7a4094c6f5a17a 30528d53979163b13cb66792e87b41f766874be6:238.29 bytes allocated after 40 warm-up compilations"
+          },
+          {
+            "name": "stress / strings / compile / JVM allocated (40 warm-ups)",
+            "value": 225.2,
+            "range": "224.8 .. 225.61",
+            "unit": "MB",
+            "extra": "sha256:83f7a8fe6bb112032f237bb7aa0533be62336e285807c34de40ee1b9114077b8 30528d53979163b13cb66792e87b41f766874be6:225.11 bytes allocated after 40 warm-up compilations"
           }
         ]
       }
